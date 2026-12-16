@@ -164,7 +164,7 @@ export const TestRunner: React.FC<TestRunnerProps> = ({ dayItem, onComplete, onB
         <div style={{ marginBottom: 16 }}>
           <button
             className="btn btn-primary"
-            onClick={() => playAudio(`/media/audio/${q.letter.slug}.mp3`)}
+            onClick={() => playAudio(`media/audio/${q.letter.slug}.mp3`)}
           >
             <Volume2 size={17} /> Audioni tinglash
           </button>

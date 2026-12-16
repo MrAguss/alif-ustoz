@@ -82,13 +82,13 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
             <button
               className="btn btn-primary"
-              onClick={() => playAudio(`/media/audio/${letter.slug}.mp3`)}
+              onClick={() => playAudio(`media/audio/${letter.slug}.mp3`)}
             >
               <Volume2 size={16} /> Harf nomi
             </button>
             <button
               className="btn"
-              onClick={() => playAudio(`/media/audio/${letter.slug}-fatha.mp3`)}
+              onClick={() => playAudio(`media/audio/${letter.slug}-fatha.mp3`)}
             >
               <Volume2 size={16} /> Fatha ({letter.vowels.fatha})
             </button>

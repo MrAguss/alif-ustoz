@@ -139,7 +139,7 @@ export function App() {
             <BarChart3 size={16} /> Statistika
           </button>
           <a
-            href="/media/alif-ustoz-media.zip"
+            href="media/alif-ustoz-media.zip"
             download
             className="nav-btn"
             style={{ textDecoration: 'none' }}
@@ -399,7 +399,7 @@ export function App() {
                         style={{ padding: '3px 7px', marginTop: 6, fontSize: 11 }}
                         onClick={(e) => {
                           e.stopPropagation();
-                          playAudio(`/media/audio/${l.slug}.mp3`);
+                          playAudio(`media/audio/${l.slug}.mp3`);
                         }}
                       >
                         <Volume2 size={12} /> Tingla
