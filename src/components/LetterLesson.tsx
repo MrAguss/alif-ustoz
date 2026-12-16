@@ -253,7 +253,7 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
             <div style={{ textAlign: 'center' }}>
               <video
                 key={letter.slug}
-                src={`/media/video/${letter.slug}.mp4`}
+                src={`media/video/${letter.slug}.mp4`}
                 controls
                 autoPlay
                 loop
@@ -265,7 +265,7 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
           {visualMode === 'image' && (
             <div style={{ textAlign: 'center' }}>
               <img
-                src={`/media/writing/${letter.slug}.webp`}
+                src={`media/writing/${letter.slug}.webp`}
                 alt={`${letter.nameUz} yozilishi`}
                 style={{ maxWidth: '100%', borderRadius: 10, border: '1px solid var(--border-subtle)' }}
               />
