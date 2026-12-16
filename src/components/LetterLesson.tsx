@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import {
   Volume2,
   Eye,
@@ -9,6 +9,8 @@ import {
   Image as ImageIcon,
   Sparkles,
   ArrowLeft,
+  PenTool,
+  Trash2,
 } from 'lucide-react';
 import type { LetterData } from '../types';
 import { playAudio } from '../utils/ramSearch';
@@ -20,7 +22,7 @@ interface LetterLessonProps {
   onBack?: () => void;
 }
 
-type VisualMode = 'animation' | 'video' | 'image';
+type VisualMode = 'animation' | 'canvas' | 'video' | 'image';
 
 export const LetterLesson: React.FC<LetterLessonProps> = ({
   letter,
@@ -33,6 +35,10 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
   const [hideGlyph, setHideGlyph] = useState<boolean>(false);
   const [animStep, setAnimStep] = useState<number>(0);
   const [isSlow, setIsSlow] = useState<boolean>(true);
+  const [audioSpeed, setAudioSpeed] = useState<number>(1);
+
+  const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  const drawingRef = useRef<boolean>(false);
 
   const forms = [
     { key: 'isolated', label: 'Alohida', glyph: letter.isolated },
@@ -54,11 +60,61 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
 
   const activeForm = forms[selectedFormIdx];
 
+  const clearCanvas = () => {
+    const c = canvasRef.current;
+    if (!c) return;
+    const ctx = c.getContext('2d');
+    if (ctx) ctx.clearRect(0, 0, c.width, c.height);
+  };
+
+  useEffect(() => {
+    clearCanvas();
+  }, [letter.slug, selectedFormIdx, visualMode]);
+
+  const getPos = (e: React.PointerEvent<HTMLCanvasElement>) => {
+    const c = canvasRef.current!;
+    const rect = c.getBoundingClientRect();
+    return {
+      x: ((e.clientX - rect.left) / rect.width) * c.width,
+      y: ((e.clientY - rect.top) / rect.height) * c.height,
+    };
+  };
+
+  const onPointerDown = (e: React.PointerEvent<HTMLCanvasElement>) => {
+    const c = canvasRef.current;
+    if (!c) return;
+    const ctx = c.getContext('2d');
+    if (!ctx) return;
+    drawingRef.current = true;
+    const { x, y } = getPos(e);
+    ctx.beginPath();
+    ctx.moveTo(x, y);
+    ctx.lineWidth = 7;
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    ctx.strokeStyle = '#143e34';
+  };
+
+  const onPointerMove = (e: React.PointerEvent<HTMLCanvasElement>) => {
+    if (!drawingRef.current) return;
+    const c = canvasRef.current;
+    if (!c) return;
+    const ctx = c.getContext('2d');
+    if (!ctx) return;
+    const { x, y } = getPos(e);
+    ctx.lineTo(x, y);
+    ctx.stroke();
+  };
+
+  const onPointerUp = () => {
+    drawingRef.current = false;
+  };
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
       {/* Header */}
       <div className="card">
-        <div className="card-header" style={{ marginBottom: 8 }}>
+        <div className="card-header" style={{ marginBottom: 10, flexWrap: 'wrap' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
             {onBack && (
               <button className="btn" onClick={onBack} title="Orqaga">
@@ -79,24 +135,54 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
             </div>
           </div>
 
-          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-            <button
-              className="btn btn-primary"
-              onClick={() => playAudio(`media/audio/${letter.slug}.mp3`)}
-            >
-              <Volume2 size={16} /> Harf nomi
-            </button>
-            <button
-              className="btn"
-              onClick={() => playAudio(`media/audio/${letter.slug}-fatha.mp3`)}
-            >
-              <Volume2 size={16} /> Fatha ({letter.vowels.fatha})
-            </button>
+          {/* Audio Speed Selector (0.5x / 1x / 2x) */}
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+            <span style={{ fontSize: 12, fontWeight: 600, color: 'var(--text-secondary)' }}>
+              Audio tezligi:
+            </span>
+            {[0.5, 1, 2].map((spd) => (
+              <button
+                key={spd}
+                className={`btn ${audioSpeed === spd ? 'btn-accent' : ''}`}
+                style={{ padding: '5px 10px', fontSize: 12.5 }}
+                onClick={() => setAudioSpeed(spd)}
+              >
+                {spd}x
+              </button>
+            ))}
           </div>
         </div>
 
+        {/* Pronunciation buttons: Letter Name + Fatha + Kasra + Zamma */}
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 12 }}>
+          <button
+            className="btn btn-primary"
+            onClick={() => playAudio(`media/audio/${letter.slug}.mp3`, audioSpeed)}
+          >
+            <Volume2 size={16} /> Harf nomi ({audioSpeed}x)
+          </button>
+          <button
+            className="btn"
+            onClick={() => playAudio(`media/audio/${letter.slug}-fatha.mp3`, audioSpeed)}
+          >
+            <Volume2 size={15} /> Fatha: <span className="arabic" style={{ fontSize: 18 }}>{letter.vowels.fatha}</span>
+          </button>
+          <button
+            className="btn"
+            onClick={() => playAudio(`media/audio/${letter.slug}-kasra.mp3`, audioSpeed)}
+          >
+            <Volume2 size={15} /> Kasra: <span className="arabic" style={{ fontSize: 18 }}>{letter.vowels.kasra}</span>
+          </button>
+          <button
+            className="btn"
+            onClick={() => playAudio(`media/audio/${letter.slug}-zamma.mp3`, audioSpeed)}
+          >
+            <Volume2 size={15} /> Zamma: <span className="arabic" style={{ fontSize: 18 }}>{letter.vowels.zamma}</span>
+          </button>
+        </div>
+
         {/* Harf turlari / Badges */}
-        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginTop: 10 }}>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
           <span className={`badge ${letter.joining === 'right-only' ? 'badge-amber' : 'badge-green'}`}>
             {letter.joining === 'right-only'
               ? "Qaysar harf (chapga ulanmaydi)"
@@ -161,6 +247,12 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
                 <Sparkles size={15} /> Jonli namoyish
               </button>
               <button
+                className={`btn ${visualMode === 'canvas' ? 'btn-primary' : ''}`}
+                onClick={() => setVisualMode('canvas')}
+              >
+                <PenTool size={15} /> Ekranda chizish
+              </button>
+              <button
                 className={`btn ${visualMode === 'video' ? 'btn-primary' : ''}`}
                 onClick={() => setVisualMode('video')}
               >
@@ -187,6 +279,12 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
                   <RotateCcw size={15} /> Qayta
                 </button>
               </div>
+            )}
+
+            {visualMode === 'canvas' && (
+              <button className="btn" onClick={clearCanvas}>
+                <Trash2 size={15} /> Tozalash
+              </button>
             )}
           </div>
 
@@ -249,6 +347,42 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
             </div>
           )}
 
+          {visualMode === 'canvas' && (
+            <div className="baseline-canvas" style={{ height: 210, cursor: 'crosshair' }}>
+              <div className="rtl-sweep">
+                <span>Ustidan chizib ko‘ring (O‘ngdan chapga) ⟵</span>
+              </div>
+              <div className="baseline-guide" />
+              <div
+                className="arabic"
+                style={{
+                  fontSize: 112,
+                  opacity: 0.14,
+                  userSelect: 'none',
+                  pointerEvents: 'none',
+                }}
+              >
+                {activeForm.glyph}
+              </div>
+              <canvas
+                ref={canvasRef}
+                width={560}
+                height={210}
+                onPointerDown={onPointerDown}
+                onPointerMove={onPointerMove}
+                onPointerUp={onPointerUp}
+                onPointerLeave={onPointerUp}
+                style={{
+                  position: 'absolute',
+                  inset: 0,
+                  width: '100%',
+                  height: '100%',
+                  touchAction: 'none',
+                }}
+              />
+            </div>
+          )}
+
           {visualMode === 'video' && (
             <div style={{ textAlign: 'center' }}>
               <video
@@ -276,9 +410,12 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
 
       {/* Talaffuz, Maxraj va Misollar */}
       <div className="card">
-        <h3 className="card-title" style={{ marginBottom: 12 }}>
-          2. Talaffuz (Maxraj) va Qo‘llanilishi
-        </h3>
+        <div className="card-header" style={{ marginBottom: 10 }}>
+          <h3 className="card-title">2. Talaffuz (Maxraj) va So‘zlarda Qo‘llanilishi</h3>
+          <span style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+            So‘zning audio talaffuzini tinglash uchun tugmani bosing
+          </span>
+        </div>
         <p style={{ margin: '0 0 10px', fontSize: 14.5 }}>{letter.makhrajUz}</p>
         <div
           style={{
@@ -303,16 +440,30 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
                 padding: 12,
                 textAlign: 'center',
                 background: 'var(--bg-page)',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                gap: 4,
               }}
             >
               <div style={{ fontSize: 11.5, color: 'var(--text-secondary)', fontWeight: 600 }}>
                 {ex.form}
               </div>
-              <div className="arabic" style={{ fontSize: 30, margin: '4px 0', color: 'var(--bg-emerald)' }}>
+              <div className="arabic" style={{ fontSize: 32, margin: '2px 0', color: 'var(--bg-emerald)' }}>
                 {ex.word}
               </div>
-              <div style={{ fontSize: 13, fontWeight: 600 }}>{ex.reading}</div>
-              <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>{ex.meaningUz}</div>
+              <div style={{ fontSize: 13, fontWeight: 700 }}>{ex.reading}</div>
+              <div style={{ fontSize: 12, color: 'var(--text-secondary)', marginBottom: 4 }}>
+                {ex.meaningUz}
+              </div>
+              <button
+                type="button"
+                className="btn"
+                style={{ padding: '5px 10px', fontSize: 12 }}
+                onClick={() => playAudio(`media/audio/words/${letter.slug}-${i}.mp3`, audioSpeed)}
+              >
+                <Volume2 size={13} /> Eshitish ({audioSpeed}x)
+              </button>
             </div>
           ))}
         </div>

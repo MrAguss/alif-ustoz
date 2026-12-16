@@ -1,9 +1,10 @@
 import lettersData from '../data/letters.json';
-import type { LetterData, UserProgress } from '../types';
+import curriculumData from '../data/curriculum.json';
+import type { CurriculumDay, LetterData, UserProgress } from '../types';
 
 export const LETTERS: LetterData[] = lettersData as LetterData[];
+export const DEFAULT_CURRICULUM: CurriculumDay[] = curriculumData as CurriculumDay[];
 
-// Build RAM index once at module load for instant O(1)/ms lookup
 const LETTER_BY_SLUG = new Map<string, LetterData>();
 for (const l of LETTERS) {
   LETTER_BY_SLUG.set(l.slug, l);
@@ -65,6 +66,7 @@ export function localRamTutorAnswer(question: string): string {
 }
 
 const PROGRESS_KEY = 'alif_ustoz_progress_v1';
+const CURRICULUM_KEY = 'alif_ustoz_custom_curriculum_v1';
 
 export function getTodayStr(): string {
   return new Date().toISOString().slice(0, 10);
@@ -94,13 +96,105 @@ export function saveProgress(progress: UserProgress): void {
   localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress));
 }
 
-export function playAudio(src: string): void {
+export function loadCurriculum(): CurriculumDay[] {
+  try {
+    const raw = localStorage.getItem(CURRICULUM_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw) as CurriculumDay[];
+      if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+    }
+  } catch {
+    // ignore
+  }
+  return DEFAULT_CURRICULUM;
+}
+
+export function saveCurriculum(days: CurriculumDay[]): void {
+  localStorage.setItem(CURRICULUM_KEY, JSON.stringify(days));
+}
+
+export function resetCurriculum(): CurriculumDay[] {
+  localStorage.removeItem(CURRICULUM_KEY);
+  return DEFAULT_CURRICULUM;
+}
+
+export function generateCustomCurriculum(
+  lettersPerDay: number,
+  testEveryDays: number
+): CurriculumDay[] {
+  const days: CurriculumDay[] = [];
+  let dayNum = 1;
+  let lessonCount = 0;
+  let blockSlugs: string[] = [];
+
+  for (let i = 0; i < LETTERS.length; i += lettersPerDay) {
+    const chunk = LETTERS.slice(i, i + lettersPerDay);
+    const slugs = chunk.map((l) => l.slug);
+    const names = chunk.map((l) => l.nameUz).join(', ');
+    lessonCount++;
+    blockSlugs = [...blockSlugs, ...slugs];
+
+    days.push({
+      day: dayNum++,
+      type: 'lesson',
+      title: `${lessonCount}-dars: ${names}`,
+      subtitle: `${chunk.length} ta harf — 4 shakl, maxraj, misol so'zlar va daftarda yozish`,
+      letterSlugs: slugs,
+      tasks: [
+        `${names} harflarini 0.5x va 1x tezlikda tinglang`,
+        `4 xil shakli va misol so'zlarni eshiting`,
+        `Daftaringizga har bir shakldan 2 qatordan yozing`,
+      ],
+    });
+
+    if (lessonCount % testEveryDays === 0 && i + lettersPerDay < LETTERS.length) {
+      days.push({
+        day: dayNum++,
+        type: 'test',
+        title: `Nazorat Testi (${blockSlugs.length} ta harf)`,
+        subtitle: `Oxirgi ${testEveryDays} kunlik harflar bo'yicha ovoz, shakl va daftar sinovi`,
+        letterSlugs: blockSlugs,
+        tasks: [
+          `Audio testdan o'ting`,
+          `Shakllar va harf turlarini ajrating`,
+          `Daftaringizga qaramasdan yozib tekshiring`,
+        ],
+      });
+      blockSlugs = [];
+    }
+  }
+
+  days.push({
+    day: dayNum,
+    type: 'test',
+    title: 'Yakuniy Katta Imtihon (Barcha 28 Harf)',
+    subtitle: "Butun arab alifbosi bo'yicha to'liq sinov",
+    letterSlugs: blockSlugs.length ? blockSlugs : LETTERS.slice(-4).map((l) => l.slug),
+    tasks: [
+      `28 ta harf bo'yicha yakuniy testni topshiring`,
+      `Zaif harflarni qayta mashq qiling`,
+    ],
+  });
+
+  return days;
+}
+
+let currentAudio: HTMLAudioElement | null = null;
+
+export function playAudio(src: string, speed: number = 1): void {
+  if (currentAudio) {
+    currentAudio.pause();
+    currentAudio.currentTime = 0;
+  }
   const audio = new Audio(src);
+  audio.playbackRate = speed;
+  audio.preservesPitch = true;
+  currentAudio = audio;
   audio.play().catch(() => {
-    // Fallback to Web Speech API if local mp3 blocked
     if ('speechSynthesis' in window) {
       const u = new SpeechSynthesisUtterance(src);
       u.lang = 'ar-SA';
+      u.rate = Math.max(0.5, Math.min(2, speed * 0.75));
       window.speechSynthesis.speak(u);
     }
   });

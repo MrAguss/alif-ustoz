@@ -9,14 +9,21 @@ import {
   Play,
   ClipboardCheck,
   Volume2,
+  SlidersHorizontal,
+  RotateCcw,
+  Shuffle,
 } from 'lucide-react';
-import curriculumData from './data/curriculum.json';
 import type { CurriculumDay, LetterData, UserProgress } from './types';
 import {
+  LETTERS,
   getLetterBySlug,
   searchLettersInRam,
   loadProgress,
   saveProgress,
+  loadCurriculum,
+  saveCurriculum,
+  resetCurriculum,
+  generateCustomCurriculum,
   getTodayStr,
   playAudio,
 } from './utils/ramSearch';
@@ -24,17 +31,25 @@ import { LetterLesson } from './components/LetterLesson';
 import { TestRunner } from './components/TestRunner';
 import { AiTutorChat } from './components/AiTutorChat';
 
-const CURRICULUM: CurriculumDay[] = curriculumData as CurriculumDay[];
-
-type Tab = 'plan' | 'alphabet' | 'stats';
+type Tab = 'plan' | 'alphabet' | 'flashcards' | 'stats';
 
 export function App() {
   const [tab, setTab] = useState<Tab>('plan');
+  const [curriculum, setCurriculum] = useState<CurriculumDay[]>(() => loadCurriculum());
   const [progress, setProgress] = useState<UserProgress>(() => loadProgress());
   const [activeDay, setActiveDay] = useState<CurriculumDay | null>(null);
   const [activeLetter, setActiveLetter] = useState<LetterData | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [filterType, setFilterType] = useState<string>('all');
+
+  // Custom plan editor state
+  const [showPlanEditor, setShowPlanEditor] = useState(false);
+  const [lettersPerDay, setLettersPerDay] = useState(3);
+  const [testEveryDays, setTestEveryDays] = useState(3);
+
+  // Flashcards state
+  const [flashIdx, setFlashIdx] = useState(0);
+  const [flashRevealed, setFlashRevealed] = useState(false);
 
   const updateProgress = (updater: (prev: UserProgress) => UserProgress) => {
     setProgress((prev) => {
@@ -82,6 +97,19 @@ export function App() {
     }));
   };
 
+  const applyCustomPlan = () => {
+    const nextPlan = generateCustomCurriculum(lettersPerDay, testEveryDays);
+    setCurriculum(nextPlan);
+    saveCurriculum(nextPlan);
+    setShowPlanEditor(false);
+  };
+
+  const handleResetPlan = () => {
+    const def = resetCurriculum();
+    setCurriculum(def);
+    setShowPlanEditor(false);
+  };
+
   const filteredLetters = useMemo(() => {
     const base = searchLettersInRam(searchQuery);
     if (filterType === 'right-only') return base.filter((l) => l.joining === 'right-only');
@@ -92,9 +120,11 @@ export function App() {
   }, [searchQuery, filterType]);
 
   const nextPendingDay =
-    CURRICULUM.find((d) => !progress.completedDays.includes(d.day)) || CURRICULUM[0];
+    curriculum.find((d) => !progress.completedDays.includes(d.day)) || curriculum[0];
 
-  const statsContext = `O'zlashtirilgan harflar: ${progress.masteredLetters.length}/28. Tugatilgan kunlar: ${progress.completedDays.length}/14. Zaif harflar: ${progress.weakLetters.join(', ') || 'yoq'}.`;
+  const statsContext = `O'zlashtirilgan harflar: ${progress.masteredLetters.length}/28. Tugatilgan kunlar: ${progress.completedDays.length}/${curriculum.length}. Zaif harflar: ${progress.weakLetters.join(', ') || 'yoq'}.`;
+
+  const flashLetter = LETTERS[flashIdx % LETTERS.length];
 
   return (
     <div className="app-shell">
@@ -129,6 +159,16 @@ export function App() {
             <BookOpen size={16} /> 28 Harf Bazasi
           </button>
           <button
+            className={`nav-btn ${tab === 'flashcards' && !activeLetter ? 'active' : ''}`}
+            onClick={() => {
+              setTab('flashcards');
+              setActiveDay(null);
+              setActiveLetter(null);
+            }}
+          >
+            <Shuffle size={16} /> Kartochkalar
+          </button>
+          <button
             className={`nav-btn ${tab === 'stats' ? 'active' : ''}`}
             onClick={() => {
               setTab('stats');
@@ -143,7 +183,7 @@ export function App() {
             download
             className="nav-btn"
             style={{ textDecoration: 'none' }}
-            title="Barcha audio, rasm va videolarni ZIP qilib yuklash (1.5 MB)"
+            title="Barcha audio, rasm va videolarni ZIP qilib yuklash"
           >
             <Download size={16} /> Media ZIP
           </a>
@@ -205,7 +245,15 @@ export function App() {
                   </ul>
                 </div>
 
-                <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between' }}>
+                <div
+                  style={{
+                    display: 'flex',
+                    gap: 10,
+                    flexWrap: 'wrap',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
+                  }}
+                >
                   <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                     {activeDay.letterSlugs.map((slug) => {
                       const l = getLetterBySlug(slug);
@@ -254,7 +302,9 @@ export function App() {
                 </div>
                 <div className="stat-box">
                   <div className="stat-label">Tugatilgan kunlar</div>
-                  <div className="stat-value">{progress.completedDays.length} / 14</div>
+                  <div className="stat-value">
+                    {progress.completedDays.length} / {curriculum.length}
+                  </div>
                 </div>
                 <div className="stat-box">
                   <div className="stat-label">Kunlik zanjir (Streak)</div>
@@ -268,29 +318,112 @@ export function App() {
                 </div>
               </div>
 
-              <div className="card" style={{ marginBottom: 18, background: 'var(--bg-emerald-soft)', borderColor: '#b7decb' }}>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 14, flexWrap: 'wrap' }}>
+              <div
+                className="card"
+                style={{
+                  marginBottom: 18,
+                  background: 'var(--bg-emerald-soft)',
+                  borderColor: '#b7decb',
+                }}
+              >
+                <div
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
+                    gap: 14,
+                    flexWrap: 'wrap',
+                  }}
+                >
                   <div>
-                    <span className="badge badge-green">Bugungi tavsiya • {nextPendingDay.day}-kun</span>
+                    <span className="badge badge-green">
+                      Bugungi tavsiya • {nextPendingDay.day}-kun
+                    </span>
                     <h2 style={{ margin: '8px 0 4px', fontSize: 19 }}>{nextPendingDay.title}</h2>
                     <div style={{ fontSize: 13.5, color: 'var(--text-secondary)' }}>
                       {nextPendingDay.subtitle}
                     </div>
                   </div>
-                  <button
-                    className="btn btn-primary"
-                    onClick={() => setActiveDay(nextPendingDay)}
-                  >
+                  <button className="btn btn-primary" onClick={() => setActiveDay(nextPendingDay)}>
                     <Play size={16} /> Boshlash
                   </button>
                 </div>
               </div>
 
-              <h3 style={{ margin: '0 0 12px', fontSize: 16 }}>
-                14 Kunlik O‘quv Rejasi (Har 3–4 kunda Nazorat Testi)
-              </h3>
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  gap: 12,
+                  flexWrap: 'wrap',
+                  marginBottom: 12,
+                }}
+              >
+                <h3 style={{ margin: 0, fontSize: 16 }}>
+                  Kunlik O‘quv Rejasi ({curriculum.length} kun • Har 3 kunda test)
+                </h3>
+                <button className="btn" onClick={() => setShowPlanEditor((s) => !s)}>
+                  <SlidersHorizontal size={15} /> Rejani o‘zgartirish
+                </button>
+              </div>
+
+              {showPlanEditor && (
+                <div className="card" style={{ marginBottom: 16, background: 'var(--bg-muted)' }}>
+                  <h4 style={{ margin: '0 0 10px', fontSize: 15 }}>
+                    Shaxsiy Rejani Tuzish (O‘zingizga moslang)
+                  </h4>
+                  <div
+                    style={{
+                      display: 'grid',
+                      gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
+                      gap: 12,
+                      marginBottom: 12,
+                    }}
+                  >
+                    <div>
+                      <label style={{ fontSize: 12.5, fontWeight: 600, display: 'block', marginBottom: 4 }}>
+                        Kuniga nechta harf?
+                      </label>
+                      <select
+                        className="input-field"
+                        value={lettersPerDay}
+                        onChange={(e) => setLettersPerDay(Number(e.target.value))}
+                      >
+                        <option value={1}>1 ta harf (juda sekin / chuqur)</option>
+                        <option value={2}>2 ta harf (o‘rtacha)</option>
+                        <option value={3}>3 ta harf (tavsiya etilgan)</option>
+                        <option value={4}>4 ta harf (tezkor)</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label style={{ fontSize: 12.5, fontWeight: 600, display: 'block', marginBottom: 4 }}>
+                        Necha kunda bir Nazorat Testi?
+                      </label>
+                      <select
+                        className="input-field"
+                        value={testEveryDays}
+                        onChange={(e) => setTestEveryDays(Number(e.target.value))}
+                      >
+                        <option value={2}>Har 2 kunda</option>
+                        <option value={3}>Har 3 kunda</option>
+                        <option value={4}>Har 4 kunda</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+                    <button className="btn btn-primary" onClick={applyCustomPlan}>
+                      <CheckCircle2 size={15} /> Yangi rejani saqlash
+                    </button>
+                    <button className="btn" onClick={handleResetPlan}>
+                      <RotateCcw size={15} /> Standart rejaga qaytarish
+                    </button>
+                  </div>
+                </div>
+              )}
+
               <div className="curriculum-grid">
-                {CURRICULUM.map((item) => {
+                {curriculum.map((item) => {
                   const isDone = progress.completedDays.includes(item.day);
                   const score = progress.testScores[item.day];
                   return (
@@ -303,7 +436,9 @@ export function App() {
                     >
                       <div>
                         <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
-                          <span className={`badge ${item.type === 'test' ? 'badge-amber' : 'badge-muted'}`}>
+                          <span
+                            className={`badge ${item.type === 'test' ? 'badge-amber' : 'badge-muted'}`}
+                          >
                             {item.day}-kun • {item.type === 'test' ? 'Nazorat Testi' : 'Dars'}
                           </span>
                           {score !== undefined && (
@@ -318,9 +453,7 @@ export function App() {
 
                       <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
                         <div className="arabic" style={{ fontSize: 22, color: 'var(--bg-emerald)' }}>
-                          {item.letterSlugs
-                            .map((s) => getLetterBySlug(s)?.isolated)
-                            .join(' ')}
+                          {item.letterSlugs.map((s) => getLetterBySlug(s)?.isolated).join(' ')}
                         </div>
                         {isDone ? (
                           <CheckCircle2 size={22} color="var(--success)" />
@@ -345,7 +478,12 @@ export function App() {
                 <div style={{ position: 'relative', minWidth: 220 }}>
                   <Search
                     size={15}
-                    style={{ position: 'absolute', left: 10, top: 11, color: 'var(--text-secondary)' }}
+                    style={{
+                      position: 'absolute',
+                      left: 10,
+                      top: 11,
+                      color: 'var(--text-secondary)',
+                    }}
                   />
                   <input
                     className="input-field"
@@ -399,7 +537,7 @@ export function App() {
                         style={{ padding: '3px 7px', marginTop: 6, fontSize: 11 }}
                         onClick={(e) => {
                           e.stopPropagation();
-                          playAudio(`media/audio/${l.slug}.mp3`);
+                          playAudio(`media/audio/${l.slug}.mp3`, 0.85);
                         }}
                       >
                         <Volume2 size={12} /> Tingla
@@ -411,7 +549,74 @@ export function App() {
             </div>
           )}
 
-          {/* Tab 3: Statistika */}
+          {/* Tab 3: Kartochkalar (Flashcards) */}
+          {!activeLetter && !activeDay && tab === 'flashcards' && (
+            <div className="card" style={{ textAlign: 'center', padding: 28 }}>
+              <div className="card-header" style={{ justifyContent: 'center' }}>
+                <h2 className="card-title">Tezkor Takrorlash Kartochkasi ({flashIdx + 1} / 28)</h2>
+              </div>
+
+              <div
+                onClick={() => setFlashRevealed((r) => !r)}
+                style={{
+                  cursor: 'pointer',
+                  background: 'var(--bg-page)',
+                  border: '2px dashed var(--border-strong)',
+                  borderRadius: 16,
+                  padding: '36px 20px',
+                  marginBottom: 18,
+                }}
+              >
+                <div className="arabic" style={{ fontSize: 92, color: 'var(--bg-emerald)', lineHeight: 1.1 }}>
+                  {flashLetter.isolated}
+                </div>
+                {flashRevealed ? (
+                  <div style={{ marginTop: 14 }}>
+                    <div style={{ fontSize: 20, fontWeight: 700 }}>
+                      {flashLetter.nameUz} — ({flashLetter.soundUz})
+                    </div>
+                    <div style={{ fontSize: 13.5, color: 'var(--text-secondary)', marginTop: 6 }}>
+                      Shakllari: <span className="arabic" style={{ fontSize: 20 }}>{flashLetter.final} {flashLetter.medial} {flashLetter.initial} {flashLetter.isolated}</span>
+                    </div>
+                    <div style={{ fontSize: 13, marginTop: 8 }}>{flashLetter.makhrajUz}</div>
+                  </div>
+                ) : (
+                  <div style={{ marginTop: 12, fontSize: 13.5, color: 'var(--text-secondary)' }}>
+                    Javobni ko‘rish uchun kartochkani bosing
+                  </div>
+                )}
+              </div>
+
+              <div style={{ display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
+                <button
+                  className="btn"
+                  onClick={() => playAudio(`media/audio/${flashLetter.slug}.mp3`, 0.75)}
+                >
+                  <Volume2 size={16} /> Sekin tinglash
+                </button>
+                <button
+                  className="btn btn-primary"
+                  onClick={() => {
+                    setFlashIdx((i) => (i + 1) % LETTERS.length);
+                    setFlashRevealed(false);
+                  }}
+                >
+                  Keyingi harf →
+                </button>
+                <button
+                  className="btn"
+                  onClick={() => {
+                    setFlashIdx(Math.floor(Math.random() * LETTERS.length));
+                    setFlashRevealed(false);
+                  }}
+                >
+                  <Shuffle size={15} /> Tasodifiy
+                </button>
+              </div>
+            </div>
+          )}
+
+          {/* Tab 4: Statistika */}
           {!activeLetter && !activeDay && tab === 'stats' && (
             <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
               <div className="card">
@@ -475,10 +680,10 @@ export function App() {
                   Oflayn Media Paket (Audio + Rasmlar + Videolar)
                 </h3>
                 <p style={{ margin: '0 0 12px', fontSize: 13.5, color: 'var(--text-secondary)' }}>
-                  Barcha 28 ta harfning MP3 audiolari, WebP yozuv chizmalari va siqilgan MP4 videolari bitta ixcham arxivda (1.5 MB).
+                  Barcha 28 ta harfning MP3 audiolari, harakatlar, misol so'zlar, WebP chizmalar va siqilgan MP4 videolari bitta arxivda.
                 </p>
                 <a
-                  href="/media/alif-ustoz-media.zip"
+                  href="media/alif-ustoz-media.zip"
                   download
                   className="btn btn-primary"
                   style={{ textDecoration: 'none' }}
