@@ -426,9 +426,9 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
       {/* 2. Shu harfda belgilar qanday ishlaydi */}
       <div className="card">
         <div className="card-header" style={{ marginBottom: 10 }}>
-          <h3 className="card-title">2. {letter.nameUz} ({letter.isolated}) harfida belgilar qanday ishlaydi?</h3>
+          <h3 className="card-title">2. {letter.nameUz} ({letter.isolated}) harfida belgilar qanday o‘qiladi?</h3>
           <span style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
-            Lotincha formula → Arabcha ko‘rinish → Sababi
+            Belgi qo‘yilganda talaffuzi va sababi
           </span>
         </div>
 
@@ -441,57 +441,57 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
           const isThick = letter.thickness === 'tafxim' || letter.slug === 'ra';
           const items = [
             {
-              label: 'Fatha (ustidagi tayoqcha ـَ)',
-              latin: `${cons} + َ = "${fR}"`,
+              label: 'Fatha (ustidagi tayoqcha)',
               ar: letter.vowels.fatha,
+              read: fR,
               why: isThick
-                ? `Bu harf yo'g'on bo'lgani uchun ustida fatha kelsa 'a' emas, yo'g'on '${fR}' deb aytiladi.`
-                : `Ingichka harf bo'lgani uchun ustida fatha kelsa yengil '${fR}' deb o'qiladi.`,
+                ? `Bu harf yo'g'on bo'lgani uchun ustida tayoqcha (fatha) kelsa, “a” emas, yo'g'on “${fR}” deb talaffuz qilinadi.`
+                : `Ingichka harf bo'lgani uchun ustida tayoqcha (fatha) kelsa, yengil “${fR}” deb o'qiladi.`,
               audio: `media/audio/${letter.slug}-fatha.mp3`,
             },
             {
-              label: 'Kasra (ostidagi tayoqcha ـِ)',
-              latin: `${cons} + ِ = "${kR}"`,
+              label: 'Kasra (ostidagi tayoqcha)',
               ar: letter.vowels.kasra,
+              read: kR,
               why:
                 letter.slug === 'ra'
-                  ? "Muhim qoida: Ra ostida kasra kelsa yo'g'on emas, ingichka 'ri' o'qiladi."
-                  : `Ostida kasra kelsa '${kR}' deb o'qiladi.`,
+                  ? "Muhim qoida: Ra harfi ostida tayoqcha (kasra) kelsa, yo'g'on emas, yumshoq “ri” deb o'qiladi."
+                  : `Harf ostida tayoqcha (kasra) kelsa, “${kR}” deb o'qiladi.`,
               audio: `media/audio/${letter.slug}-kasra.mp3`,
             },
             {
-              label: 'Zamma (ustidagi vergul ـُ)',
-              latin: `${cons} + ُ = "${zR}"`,
+              label: 'Zamma (ustidagi vergul)',
               ar: letter.vowels.zamma,
-              why: `Ustida zamma kelsa lablarni cho'zib '${zR}' deb talaffuz qilinadi.`,
+              read: zR,
+              why: `Harf ustida zamma kelsa, lablarni cho'zib “${zR}” deb aytiladi.`,
               audio: `media/audio/${letter.slug}-zamma.mp3`,
             },
             {
-              label: 'Sukun (ustidagi doiracha ـْ)',
-              latin: `a + ${cons}ْ = "a${cons}"`,
+              label: 'Sukun (ustidagi doiracha)',
               ar: `أَ${base}ْ`,
-              why: `Unli yo'qligini bildiradi — oldingi harfga qo'shilib '${cons}' tovushida to'xtaydi.`,
+              read: `a${cons}`,
+              why: `Harfning unlisi yo'qligini bildiradi — oldingi tovushga qo'shilib “${cons}” da to'xtaydi.`,
               audio: `media/audio/${letter.slug}.mp3`,
             },
             {
-              label: 'Tashdid (ustidagi W belgi ـّ)',
-              latin: `a + ${cons}َّ = "a${cons}-${fR}"`,
+              label: 'Tashdid (ustidagi bosish belgisi)',
               ar: `أَ${base}َّ`,
-              why: `Harfni ikkilantirib (bosib) o'qish kerak: a${cons}-${fR}.`,
+              read: `a${cons}-${fR}`,
+              why: `Harfni ikkilantirib (bosib) o'qish kerak: “a${cons}-${fR}”.`,
               audio: `media/audio/${letter.slug}-fatha.mp3`,
             },
             {
-              label: 'Tanvin (qo‘shaloq belgi ـً)',
-              latin: `${cons} + ًا = "${fR}n"`,
+              label: 'Tanvin (qo‘shaloq belgi)',
               ar: `${base}ًا`,
-              why: `So'z oxirida kelib oxiriga '-n' tovushini qo'shadi: '${fR}n'.`,
+              read: `${fR}n`,
+              why: `So'z oxirida kelib, oxiriga “-n” tovushini qo'shadi: “${fR}n”.`,
               audio: `media/audio/${letter.slug}-fatha.mp3`,
             },
             {
-              label: 'Mad (ا / ي / و bilan cho‘zish)',
-              latin: `"${fR}ā / ${kR}ī / ${zR}ū"`,
+              label: 'Cho‘zish (Mad harflari bilan)',
               ar: `${base}َا • ${base}ِي • ${base}ُو`,
-              why: `O'zidan keyin Alif/Ya/Vov kelsa unli tovush 2 barobar cho'zib o'qiladi.`,
+              read: `${fR}ā / ${kR}ī / ${zR}ū`,
+              why: `Ortidan Alif, Ya yoki Vov kelsa, unli tovush 2 barobar cho'zib o'qiladi.`,
               audio: `media/audio/${letter.slug}-fatha.mp3`,
             },
           ];
@@ -505,26 +505,36 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'space-between',
-                    gap: 12,
+                    gap: 14,
                     flexWrap: 'wrap',
-                    padding: '10px 12px',
+                    padding: '10px 14px',
                     borderRadius: 10,
                     background: 'var(--bg-page)',
                     border: '1px solid var(--border-subtle)',
                   }}
                 >
-                  <div style={{ flex: 1, minWidth: 220 }}>
-                    <div style={{ fontWeight: 700, fontSize: 13.5, color: 'var(--bg-emerald)' }}>
-                      {it.label}
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 14, flex: 1, minWidth: 240 }}>
+                    <div
+                      className="arabic"
+                      style={{
+                        fontSize: 34,
+                        minWidth: 64,
+                        textAlign: 'center',
+                        color: 'var(--bg-emerald)',
+                        background: 'var(--bg-emerald-soft)',
+                        borderRadius: 8,
+                        padding: '4px 8px',
+                      }}
+                    >
+                      {it.ar}
                     </div>
-                    <div style={{ fontSize: 13.5, marginTop: 2 }}>
-                      <strong>Lotincha:</strong> {it.latin} &nbsp;|&nbsp; <strong>Arabcha:</strong>{' '}
-                      <span className="arabic" style={{ fontSize: 21, color: 'var(--bg-emerald)' }}>
-                        {it.ar}
-                      </span>
-                    </div>
-                    <div style={{ fontSize: 12.5, color: 'var(--text-secondary)', marginTop: 2 }}>
-                      {it.why}
+                    <div>
+                      <div style={{ fontWeight: 700, fontSize: 14 }}>
+                        {it.label} — O‘qilishi: <span style={{ color: 'var(--text-accent)' }}>“{it.read}”</span>
+                      </div>
+                      <div style={{ fontSize: 12.5, color: 'var(--text-secondary)', marginTop: 2 }}>
+                        {it.why}
+                      </div>
                     </div>
                   </div>
                   <button
