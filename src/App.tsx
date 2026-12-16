@@ -12,7 +12,6 @@ import {
   SlidersHorizontal,
   RotateCcw,
   Shuffle,
-  Sparkles,
 } from 'lucide-react';
 import type { CurriculumDay, LetterData, UserProgress } from './types';
 import {
@@ -31,9 +30,9 @@ import {
 import { LetterLesson } from './components/LetterLesson';
 import { TestRunner } from './components/TestRunner';
 import { AiTutorChat } from './components/AiTutorChat';
-import { HarakatlarLab } from './components/HarakatlarLab';
+import { SymbolsLesson } from './components/SymbolsLesson';
 
-type Tab = 'plan' | 'alphabet' | 'rules' | 'flashcards' | 'stats';
+type Tab = 'plan' | 'alphabet' | 'flashcards' | 'stats';
 
 export function App() {
   const [tab, setTab] = useState<Tab>('plan');
@@ -161,16 +160,6 @@ export function App() {
             <BookOpen size={16} /> 28 Harf Bazasi
           </button>
           <button
-            className={`nav-btn ${tab === 'rules' && !activeLetter ? 'active' : ''}`}
-            onClick={() => {
-              setTab('rules');
-              setActiveDay(null);
-              setActiveLetter(null);
-            }}
-          >
-            <Sparkles size={16} /> Harakatlar & Qoidalar
-          </button>
-          <button
             className={`nav-btn ${tab === 'flashcards' && !activeLetter ? 'active' : ''}`}
             onClick={() => {
               setTab('flashcards');
@@ -214,7 +203,15 @@ export function App() {
             />
           )}
 
-          {/* Active Day Lesson or Test view */}
+          {/* Active Day Symbols, Lesson or Test view */}
+          {!activeLetter && activeDay && activeDay.type === 'symbols' && (
+            <SymbolsLesson
+              isCompleted={progress.completedDays.includes(activeDay.day)}
+              onCompleteDay={() => markDayCompleted(activeDay.day)}
+              onBack={() => setActiveDay(null)}
+            />
+          )}
+
           {!activeLetter && activeDay && activeDay.type === 'test' && (
             <TestRunner
               dayItem={activeDay}
@@ -451,7 +448,12 @@ export function App() {
                           <span
                             className={`badge ${item.type === 'test' ? 'badge-amber' : 'badge-muted'}`}
                           >
-                            {item.day}-kun • {item.type === 'test' ? 'Nazorat Testi' : 'Dars'}
+                            {item.day}-kun •{' '}
+                            {item.type === 'test'
+                              ? 'Nazorat Testi'
+                              : item.type === 'symbols'
+                              ? 'Belgilar'
+                              : 'Dars'}
                           </span>
                           {score !== undefined && (
                             <span className="badge badge-green">Natija: {score}%</span>
@@ -560,9 +562,6 @@ export function App() {
               </div>
             </div>
           )}
-
-          {/* Tab 2.5: Harakatlar & Qoidalar */}
-          {!activeLetter && !activeDay && tab === 'rules' && <HarakatlarLab />}
 
           {/* Tab 3: Kartochkalar (Flashcards) */}
           {!activeLetter && !activeDay && tab === 'flashcards' && (

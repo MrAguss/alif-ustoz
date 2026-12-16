@@ -43,7 +43,7 @@ export interface LetterData {
 
 export interface CurriculumDay {
   day: number;
-  type: 'lesson' | 'test';
+  type: 'symbols' | 'lesson' | 'test';
   title: string;
   subtitle: string;
   letterSlugs: string[];

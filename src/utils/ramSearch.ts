@@ -66,7 +66,7 @@ export function localRamTutorAnswer(question: string): string {
 }
 
 const PROGRESS_KEY = 'alif_ustoz_progress_v1';
-const CURRICULUM_KEY = 'alif_ustoz_custom_curriculum_v1';
+const CURRICULUM_KEY = 'alif_ustoz_custom_curriculum_v2';
 
 export function getTodayStr(): string {
   return new Date().toISOString().slice(0, 10);
@@ -122,8 +122,21 @@ export function generateCustomCurriculum(
   lettersPerDay: number,
   testEveryDays: number
 ): CurriculumDay[] {
-  const days: CurriculumDay[] = [];
-  let dayNum = 1;
+  const days: CurriculumDay[] = [
+    {
+      day: 1,
+      type: 'symbols',
+      title: "1-kun: Arab Belgilari (Harakatlar) — Lotincha va Arabcha",
+      subtitle: "Harflardan oldin belgilar (َ ِ ُ ْ ّ ً) talaffuzni qanday o'zgartirishini o'rganing",
+      letterSlugs: [],
+      tasks: [
+        "Lotin harflari ustida Fatha, Kasra, Zamma, Sukun, Tashdid qanday ishlashini ko'ring",
+        "Ingichka (da) va Yo'g'on (ro) farqini eshiting",
+        "Daftaringizga belgilarni yozib oling",
+      ],
+    },
+  ];
+  let dayNum = 2;
   let lessonCount = 0;
   let blockSlugs: string[] = [];
 

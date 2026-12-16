@@ -1,43 +1,54 @@
 [
   {
     "day": 1,
-    "type": "lesson",
-    "title": "1-kun: Alif, Ba, Ta",
-    "subtitle": "Arab yozuvining yo'nalishi, qaysar Alif va nuqtali qayiqchalar",
-    "letterSlugs": ["alif", "ba", "ta"],
+    "type": "symbols",
+    "title": "1-kun: Arab Belgilari (Harakatlar) — Lotincha va Arabcha",
+    "subtitle": "Harflarni o'rganishdan oldin belgilar (َ ِ ُ ْ ّ ً) talaffuzni qanday o'zgartirishini o'rganing",
+    "letterSlugs": [],
     "tasks": [
-      "Alif, Ba, Ta harflarini 0.5x va 1x tezlikda tinglang",
-      "Har bir harfning 4 xil shaklini va misol so'zlar talaffuzini eshiting",
-      "Daftaringizga har bir shakldan 2 qatordan yozing"
+      "Avval lotin harflari ustida Fatha, Kasra, Zamma, Sukun, Tashdid qanday ishlashini ko'ring",
+      "Ingichka (da) va Yo'g'on (ro) harflarda belgi talaffuzni qanday o'zgartirishini eshiting",
+      "Daftaringizga har bir belgini namunasi bilan yozib oling"
     ]
   },
   {
     "day": 2,
     "type": "lesson",
-    "title": "2-kun: Sa, Jim, Ha",
-    "subtitle": "Peltek 's', til o'rtasidan 'j' va yumshoq tomoq 'h'",
-    "letterSlugs": ["tha", "jim", "ha"],
+    "title": "2-kun: Alif, Ba, Ta",
+    "subtitle": "Ilk 3 ta harf — 4 shakl, belgilar bilan o'qilishi va misol so'zlar",
+    "letterSlugs": ["alif", "ba", "ta"],
     "tasks": [
-      "Peltek ث va tomoq ح tovushlarini sekin tezlikda takrorlang",
-      "Qorinli harflarning (ج، ح) bosh va o'rta shakllarini daftarda mashq qiling",
-      "Misol so'zlarni eshitib talaffuz qiling"
+      "Har bir harfning 4 xil shaklini va belgilari bilan o'qilishini ko'ring",
+      "Misol so'zlarni 0.5x va 1x tezlikda tinglang",
+      "Daftaringizga har bir shakldan 2 qatordan yozing"
     ]
   },
   {
     "day": 3,
     "type": "lesson",
-    "title": "3-kun: Xo, Dal, Zal",
-    "subtitle": "Yo'g'on tomoq 'x' va qaysar burchak harflar",
-    "letterSlugs": ["kha", "dal", "dhal"],
+    "title": "3-kun: Sa, Jim, Ha",
+    "subtitle": "Peltek 's', til o'rtasidan 'j' va yumshoq tomoq 'h'",
+    "letterSlugs": ["tha", "jim", "ha"],
     "tasks": [
-      "خ (yo'g'on) va د، ذ (qaysar — chapga ulanmaydi) qoidalarini ko'ring",
-      "Daftaringizga 3 ta harfning 4 xil shaklini yozib chiqing"
+      "Peltek ث va tomoq ح harflarining belgilar bilan o'qilishini tinglang",
+      "Daftaringizga 3 ta harfning 4 xil shaklini yozing"
     ]
   },
   {
     "day": 4,
+    "type": "lesson",
+    "title": "4-kun: Xo, Dal, Zal",
+    "subtitle": "Yo'g'on 'xo' (خَ), ingichka 'da' (دَ) va qaysar harflar",
+    "letterSlugs": ["kha", "dal", "dhal"],
+    "tasks": [
+      "خَ (yo'g'on xo) va دَ (ingichka da) talaffuz farqiga e'tibor bering",
+      "Daftaringizga 3 ta harfni yozib mashq qiling"
+    ]
+  },
+  {
+    "day": 5,
     "type": "test",
-    "title": "1-Nazorat Testi (1–3-kunlar)",
+    "title": "1-Nazorat Testi (2–4-kunlar)",
     "subtitle": "Dastlabki 9 ta harf (ا – ذ) bo'yicha ovoz, shakl va daftar sinovi",
     "letterSlugs": ["alif", "ba", "ta", "tha", "jim", "ha", "kha", "dal", "dhal"],
     "tasks": [
@@ -47,42 +58,42 @@
     ]
   },
   {
-    "day": 5,
-    "type": "lesson",
-    "title": "4-kun: Ra, Zay, Sin",
-    "subtitle": "Sirpanuvchi qaysar harflar va tishchali Sin",
-    "letterSlugs": ["ra", "zay", "sin"],
-    "tasks": [
-      "ر va ز ning satr ostiga tushishini animatsiyada kuzating",
-      "س ning 3 tishchasi va kosasini daftarda chizing"
-    ]
-  },
-  {
     "day": 6,
     "type": "lesson",
-    "title": "5-kun: Shin, Sod, Dod",
-    "subtitle": "Ingichka 'sh' va yo'g'on (tafxim) halqali harflar",
-    "letterSlugs": ["shin", "sad", "dad"],
+    "title": "5-kun: Ra, Zay, Sin",
+    "subtitle": "رَ (ro) vs رِ (ri) qoidasi va sirpanuvchi harflar",
+    "letterSlugs": ["ra", "zay", "sin"],
     "tasks": [
-      "س va ص o'rtasidagi ingichka/yo'g'on farqni 0.5x da tinglang",
-      "Dod (ض) maxrajini va misol so'zlarini takrorlang"
+      "Ra harfida fatha 'ro', kasra 'ri' o'qilishini ichidagi qoidadan o'qing",
+      "Daftaringizga 3 ta harfni yozing"
     ]
   },
   {
     "day": 7,
     "type": "lesson",
-    "title": "6-kun: To, Zo, Ayn",
-    "subtitle": "Yo'g'on tayoqchali harflar va tomoq o'rtasidan Ayn",
-    "letterSlugs": ["ta-emphatic", "zha", "ayn"],
+    "title": "6-kun: Shin, Sod, Dod",
+    "subtitle": "Ingichka 'sh' va yo'g'on (so, do) halqali harflar",
+    "letterSlugs": ["shin", "sad", "dad"],
     "tasks": [
-      "ط va ظ ning halqa + tayoqcha yozilishini ko'ring",
-      "ع (Ayn) tovushini va o'rta shaklda yopilishini mashq qiling"
+      "سَ (sa) vs صَ (so) va دَ (da) vs ضَ (do) farqini eshiting",
+      "Daftaringizga 4 xil shaklini yozing"
     ]
   },
   {
     "day": 8,
+    "type": "lesson",
+    "title": "7-kun: To, Zo, Ayn",
+    "subtitle": "Yo'g'on طَ (to), ظَ (zo) va tomoq o'rtasidan ع",
+    "letterSlugs": ["ta-emphatic", "zha", "ayn"],
+    "tasks": [
+      "ط va ظ harflarining halqa + tayoqcha yozilishini ko'ring",
+      "ع (Ayn) tovushini va belgilar bilan o'qilishini mashq qiling"
+    ]
+  },
+  {
+    "day": 9,
     "type": "test",
-    "title": "2-Nazorat Testi (5–7-kunlar)",
+    "title": "2-Nazorat Testi (6–8-kunlar)",
     "subtitle": "Yo'g'on (tafxim) va ingichka harflar sinovi (ر – ع)",
     "letterSlugs": ["ra", "zay", "sin", "shin", "sad", "dad", "ta-emphatic", "zha", "ayn"],
     "tasks": [
@@ -91,31 +102,31 @@
     ]
   },
   {
-    "day": 9,
-    "type": "lesson",
-    "title": "7-kun: G'ayn, Fa, Qof",
-    "subtitle": "Tomoq va dumaloq boshchali harflar farqi",
-    "letterSlugs": ["ghayn", "fa", "qaf"],
-    "tasks": [
-      "ف (satr ustida, 1 nuqta) va ق (satr ostida, 2 nuqta) farqini yozing",
-      "Misol so'zlarni audioda tinglang"
-    ]
-  },
-  {
     "day": 10,
     "type": "lesson",
-    "title": "8-kun: Kaf, Lam, Mim",
-    "subtitle": "Eng ko'p ishlatiladigan harflar va maxsus shakllar",
-    "letterSlugs": ["kaf", "lam", "mim"],
+    "title": "8-kun: G'ayn, Fa, Qof",
+    "subtitle": "Yo'g'on غَ (g'o), قَ (qo) va ingichka فَ (fa)",
+    "letterSlugs": ["ghayn", "fa", "qaf"],
     "tasks": [
-      "ك ning alohida va bosh shakllarini solishtiring",
-      "ل va ا ulanish farqini daftarda yozib mustahkamlang"
+      "ف (1 nuqta, satr ustida) va ق (2 nuqta, satr ostida) farqini yozing",
+      "Misol so'zlarni audioda tinglang"
     ]
   },
   {
     "day": 11,
     "type": "lesson",
-    "title": "9-kun: Nun, Ha (yengil), Vov, Ya",
+    "title": "9-kun: Kaf, Lam, Mim",
+    "subtitle": "Eng ko'p ishlatiladigan harflar va maxsus shakllar",
+    "letterSlugs": ["kaf", "lam", "mim"],
+    "tasks": [
+      "ك ning alohida va bosh shakllarini solishtiring",
+      "ل va ا ulanish farqini daftarda yozing"
+    ]
+  },
+  {
+    "day": 12,
+    "type": "lesson",
+    "title": "10-kun: Nun, Ha (yengil), Vov, Ya",
     "subtitle": "Alifboning yakuniy 4 ta harfi",
     "letterSlugs": ["nun", "ha-soft", "waw", "ya"],
     "tasks": [
@@ -124,14 +135,14 @@
     ]
   },
   {
-    "day": 12,
+    "day": 13,
     "type": "test",
     "title": "Yakuniy Katta Imtihon (Barcha 28 Harf)",
     "subtitle": "Butun arab alifbosi bo'yicha to'liq sinov",
     "letterSlugs": ["ghayn", "fa", "qaf", "kaf", "lam", "mim", "nun", "ha-soft", "waw", "ya"],
     "tasks": [
       "28 ta harf bo'yicha yakuniy testni topshiring",
-      "Zaif chiqqan harflarni qayta mashq qiling"
+      "Zaif harflarni qayta mashq qiling"
     ]
   }
 ]

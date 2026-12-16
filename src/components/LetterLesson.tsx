@@ -423,10 +423,129 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
         </div>
       </div>
 
-      {/* Talaffuz, Maxraj va Misollar */}
+      {/* 2. Shu harfda belgilar qanday ishlaydi */}
       <div className="card">
         <div className="card-header" style={{ marginBottom: 10 }}>
-          <h3 className="card-title">2. Talaffuz (Maxraj) va So‘zlarda Qo‘llanilishi</h3>
+          <h3 className="card-title">2. {letter.nameUz} ({letter.isolated}) harfida belgilar qanday ishlaydi?</h3>
+          <span style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+            Lotincha formula → Arabcha ko‘rinish → Sababi
+          </span>
+        </div>
+
+        {(() => {
+          const base = letter.isolated;
+          const fR = letter.vowelReadings.fatha;
+          const kR = letter.vowelReadings.kasra;
+          const zR = letter.vowelReadings.zamma;
+          const cons = fR.slice(0, -1) || fR;
+          const isThick = letter.thickness === 'tafxim' || letter.slug === 'ra';
+          const items = [
+            {
+              label: 'Fatha (ustidagi tayoqcha ـَ)',
+              latin: `${cons} + َ = "${fR}"`,
+              ar: letter.vowels.fatha,
+              why: isThick
+                ? `Bu harf yo'g'on bo'lgani uchun ustida fatha kelsa 'a' emas, yo'g'on '${fR}' deb aytiladi.`
+                : `Ingichka harf bo'lgani uchun ustida fatha kelsa yengil '${fR}' deb o'qiladi.`,
+              audio: `media/audio/${letter.slug}-fatha.mp3`,
+            },
+            {
+              label: 'Kasra (ostidagi tayoqcha ـِ)',
+              latin: `${cons} + ِ = "${kR}"`,
+              ar: letter.vowels.kasra,
+              why:
+                letter.slug === 'ra'
+                  ? "Muhim qoida: Ra ostida kasra kelsa yo'g'on emas, ingichka 'ri' o'qiladi."
+                  : `Ostida kasra kelsa '${kR}' deb o'qiladi.`,
+              audio: `media/audio/${letter.slug}-kasra.mp3`,
+            },
+            {
+              label: 'Zamma (ustidagi vergul ـُ)',
+              latin: `${cons} + ُ = "${zR}"`,
+              ar: letter.vowels.zamma,
+              why: `Ustida zamma kelsa lablarni cho'zib '${zR}' deb talaffuz qilinadi.`,
+              audio: `media/audio/${letter.slug}-zamma.mp3`,
+            },
+            {
+              label: 'Sukun (ustidagi doiracha ـْ)',
+              latin: `a + ${cons}ْ = "a${cons}"`,
+              ar: `أَ${base}ْ`,
+              why: `Unli yo'qligini bildiradi — oldingi harfga qo'shilib '${cons}' tovushida to'xtaydi.`,
+              audio: `media/audio/${letter.slug}.mp3`,
+            },
+            {
+              label: 'Tashdid (ustidagi W belgi ـّ)',
+              latin: `a + ${cons}َّ = "a${cons}-${fR}"`,
+              ar: `أَ${base}َّ`,
+              why: `Harfni ikkilantirib (bosib) o'qish kerak: a${cons}-${fR}.`,
+              audio: `media/audio/${letter.slug}-fatha.mp3`,
+            },
+            {
+              label: 'Tanvin (qo‘shaloq belgi ـً)',
+              latin: `${cons} + ًا = "${fR}n"`,
+              ar: `${base}ًا`,
+              why: `So'z oxirida kelib oxiriga '-n' tovushini qo'shadi: '${fR}n'.`,
+              audio: `media/audio/${letter.slug}-fatha.mp3`,
+            },
+            {
+              label: 'Mad (ا / ي / و bilan cho‘zish)',
+              latin: `"${fR}ā / ${kR}ī / ${zR}ū"`,
+              ar: `${base}َا • ${base}ِي • ${base}ُو`,
+              why: `O'zidan keyin Alif/Ya/Vov kelsa unli tovush 2 barobar cho'zib o'qiladi.`,
+              audio: `media/audio/${letter.slug}-fatha.mp3`,
+            },
+          ];
+
+          return (
+            <div style={{ display: 'grid', gap: 8 }}>
+              {items.map((it, idx) => (
+                <div
+                  key={idx}
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
+                    gap: 12,
+                    flexWrap: 'wrap',
+                    padding: '10px 12px',
+                    borderRadius: 10,
+                    background: 'var(--bg-page)',
+                    border: '1px solid var(--border-subtle)',
+                  }}
+                >
+                  <div style={{ flex: 1, minWidth: 220 }}>
+                    <div style={{ fontWeight: 700, fontSize: 13.5, color: 'var(--bg-emerald)' }}>
+                      {it.label}
+                    </div>
+                    <div style={{ fontSize: 13.5, marginTop: 2 }}>
+                      <strong>Lotincha:</strong> {it.latin} &nbsp;|&nbsp; <strong>Arabcha:</strong>{' '}
+                      <span className="arabic" style={{ fontSize: 21, color: 'var(--bg-emerald)' }}>
+                        {it.ar}
+                      </span>
+                    </div>
+                    <div style={{ fontSize: 12.5, color: 'var(--text-secondary)', marginTop: 2 }}>
+                      {it.why}
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    className="btn"
+                    style={{ padding: '5px 10px', fontSize: 12 }}
+                    onClick={() => playAudio(it.audio, audioSpeed)}
+                  >
+                    <Volume2 size={13} /> Eshitish ({audioSpeed}x)
+                  </button>
+                </div>
+              ))}
+            </div>
+          );
+        })()}
+      </div>
+
+      {/* 3. Talaffuz, Maxraj va Misollar */}
+      <div className="card">
+        <div className="card-header" style={{ marginBottom: 10 }}>
+          <h3 className="card-title">3. Talaffuz (Maxraj) va So‘zlarda Qo‘llanilishi</h3>
           <span style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
             So‘zning audio talaffuzini tinglash uchun tugmani bosing
           </span>
