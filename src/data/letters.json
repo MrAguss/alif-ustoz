@@ -24,12 +24,37 @@
         "So'z o'rtasida/oxirida kelsa, o'ngdagi harfdan pastdan yuqoriga ko'tarilib yoziladi."
       ]
     },
-    "vowels": { "fatha": "أَ", "kasra": "إِ", "zamma": "أُ" },
+    "vowels": {
+      "fatha": "أَ",
+      "kasra": "إِ",
+      "zamma": "أُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "أَسَد", "reading": "asad", "meaningUz": "sher" },
-      { "form": "O'rtasida", "word": "كِتَاب", "reading": "kitāb", "meaningUz": "kitob" },
-      { "form": "Oxirida", "word": "دَعَا", "reading": "da'ā", "meaningUz": "chaqirdi" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "أَسَد",
+        "reading": "asad",
+        "meaningUz": "sher"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "كِتَاب",
+        "reading": "kitāb",
+        "meaningUz": "kitob"
+      },
+      {
+        "form": "Oxirida",
+        "word": "دَعَا",
+        "reading": "da'ā",
+        "meaningUz": "chaqirdi"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "a",
+      "kasra": "i",
+      "zamma": "u"
+    },
+    "specialRulesUz": "Alif o'zida harakatsiz bo'lsa, oldingi fathani cho'zadi (ā). Hamza bilan (أَ إِ أُ) kelganda esa 'a, i, u' o'qiladi."
   },
   {
     "id": 2,
@@ -58,12 +83,36 @@
         "Oxirida tagiga 1 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "بَ", "kasra": "بِ", "zamma": "بُ" },
+    "vowels": {
+      "fatha": "بَ",
+      "kasra": "بِ",
+      "zamma": "بُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "بَيْت", "reading": "bayt", "meaningUz": "uy" },
-      { "form": "O'rtasida", "word": "كَتَبَ", "reading": "kataba", "meaningUz": "yozdi" },
-      { "form": "Oxirida", "word": "كِتَاب", "reading": "kitāb", "meaningUz": "kitob" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "بَيْت",
+        "reading": "bayt",
+        "meaningUz": "uy"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "كَتَبَ",
+        "reading": "kataba",
+        "meaningUz": "yozdi"
+      },
+      {
+        "form": "Oxirida",
+        "word": "كِتَاب",
+        "reading": "kitāb",
+        "meaningUz": "kitob"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "ba",
+      "kasra": "bi",
+      "zamma": "bu"
+    }
   },
   {
     "id": 3,
@@ -91,12 +140,36 @@
         "Tepasiga yonma-yon 2 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "تَ", "kasra": "تِ", "zamma": "تُ" },
+    "vowels": {
+      "fatha": "تَ",
+      "kasra": "تِ",
+      "zamma": "تُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "تَمْر", "reading": "tamr", "meaningUz": "xurmo" },
-      { "form": "O'rtasida", "word": "مَكْتَب", "reading": "maktab", "meaningUz": "stol / idora" },
-      { "form": "Oxirida", "word": "بَيْت", "reading": "bayt", "meaningUz": "uy" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "تَمْر",
+        "reading": "tamr",
+        "meaningUz": "xurmo"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "مَكْتَب",
+        "reading": "maktab",
+        "meaningUz": "stol / idora"
+      },
+      {
+        "form": "Oxirida",
+        "word": "بَيْت",
+        "reading": "bayt",
+        "meaningUz": "uy"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "ta",
+      "kasra": "ti",
+      "zamma": "tu"
+    }
   },
   {
     "id": 4,
@@ -123,12 +196,37 @@
         "Tepasiga uchburchak ko'rinishida 3 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "ثَ", "kasra": "ثِ", "zamma": "ثُ" },
+    "vowels": {
+      "fatha": "ثَ",
+      "kasra": "ثِ",
+      "zamma": "ثُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "ثَوْب", "reading": "sawb", "meaningUz": "kiyim" },
-      { "form": "O'rtasida", "word": "مَثَل", "reading": "masal", "meaningUz": "misol" },
-      { "form": "Oxirida", "word": "بَحْث", "reading": "bahs", "meaningUz": "tadqiqot" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "ثَوْب",
+        "reading": "sawb",
+        "meaningUz": "kiyim"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "مَثَل",
+        "reading": "masal",
+        "meaningUz": "misol"
+      },
+      {
+        "form": "Oxirida",
+        "word": "بَحْث",
+        "reading": "bahs",
+        "meaningUz": "tadqiqot"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "sa",
+      "kasra": "si",
+      "zamma": "su"
+    },
+    "specialRulesUz": "Peltek 's' — til uchi tishlar uchida bo'ladi."
   },
   {
     "id": 5,
@@ -156,12 +254,36 @@
         "Qornining ichiga 1 ta nuqta qo'ying (bosh/o'rta shaklda qorin yozilmaydi, nuqta satr ostida qoladi)."
       ]
     },
-    "vowels": { "fatha": "جَ", "kasra": "جِ", "zamma": "جُ" },
+    "vowels": {
+      "fatha": "جَ",
+      "kasra": "جِ",
+      "zamma": "جُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "جَمَل", "reading": "jamal", "meaningUz": "tuya" },
-      { "form": "O'rtasida", "word": "مَسْجِد", "reading": "masjid", "meaningUz": "masjid" },
-      { "form": "Oxirida", "word": "ثَلْج", "reading": "salj", "meaningUz": "qor" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "جَمَل",
+        "reading": "jamal",
+        "meaningUz": "tuya"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "مَسْجِد",
+        "reading": "masjid",
+        "meaningUz": "masjid"
+      },
+      {
+        "form": "Oxirida",
+        "word": "ثَلْج",
+        "reading": "salj",
+        "meaningUz": "qor"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "ja",
+      "kasra": "ji",
+      "zamma": "ju"
+    }
   },
   {
     "id": 6,
@@ -189,12 +311,36 @@
         "Bosh va o'rta shaklda satr bo'ylab chapga davom eting."
       ]
     },
-    "vowels": { "fatha": "حَ", "kasra": "حِ", "zamma": "حُ" },
+    "vowels": {
+      "fatha": "حَ",
+      "kasra": "حِ",
+      "zamma": "حُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "حَلِيب", "reading": "halīb", "meaningUz": "sut" },
-      { "form": "O'rtasida", "word": "بَحْر", "reading": "bahr", "meaningUz": "dengiz" },
-      { "form": "Oxirida", "word": "مِلْح", "reading": "milh", "meaningUz": "tuz" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "حَلِيب",
+        "reading": "halīb",
+        "meaningUz": "sut"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "بَحْر",
+        "reading": "bahr",
+        "meaningUz": "dengiz"
+      },
+      {
+        "form": "Oxirida",
+        "word": "مِلْح",
+        "reading": "milh",
+        "meaningUz": "tuz"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "ha",
+      "kasra": "hi",
+      "zamma": "hu"
+    }
   },
   {
     "id": 7,
@@ -221,12 +367,37 @@
         "Eng tepasiga 1 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "خَ", "kasra": "خِ", "zamma": "خُ" },
+    "vowels": {
+      "fatha": "خَ",
+      "kasra": "خِ",
+      "zamma": "خُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "خُبْز", "reading": "xubz", "meaningUz": "non" },
-      { "form": "O'rtasida", "word": "نَخْلَة", "reading": "naxla", "meaningUz": "xurmo daraxti" },
-      { "form": "Oxirida", "word": "مَطْبَخ", "reading": "matbax", "meaningUz": "oshxona" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "خُبْز",
+        "reading": "xubz",
+        "meaningUz": "non"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "نَخْلَة",
+        "reading": "naxla",
+        "meaningUz": "xurmo daraxti"
+      },
+      {
+        "form": "Oxirida",
+        "word": "مَطْبَخ",
+        "reading": "matbax",
+        "meaningUz": "oshxona"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "xo",
+      "kasra": "xi",
+      "zamma": "xu"
+    },
+    "specialRulesUz": "Yo'g'on (tafxim) harf: ustida fatha (خَ) bo'lsa 'xa' emas, yo'g'on 'xo' deb o'qiladi!"
   },
   {
     "id": 8,
@@ -253,12 +424,37 @@
         "Satrga yetganda o'ngdan chapga kichik gorizontal chiziq bilan tugating."
       ]
     },
-    "vowels": { "fatha": "دَ", "kasra": "دِ", "zamma": "دُ" },
+    "vowels": {
+      "fatha": "دَ",
+      "kasra": "دِ",
+      "zamma": "دُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "دَرْس", "reading": "dars", "meaningUz": "dars" },
-      { "form": "O'rtasida", "word": "مَدْرَسَة", "reading": "madrasa", "meaningUz": "maktab" },
-      { "form": "Oxirida", "word": "يَد", "reading": "yad", "meaningUz": "qo'l" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "دَرْس",
+        "reading": "dars",
+        "meaningUz": "dars"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "مَدْرَسَة",
+        "reading": "madrasa",
+        "meaningUz": "maktab"
+      },
+      {
+        "form": "Oxirida",
+        "word": "يَد",
+        "reading": "yad",
+        "meaningUz": "qo'l"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "da",
+      "kasra": "di",
+      "zamma": "du"
+    },
+    "specialRulesUz": "Ingichka harf: ustida fatha (دَ) bo'lsa yengil 'da' o'qiladi."
   },
   {
     "id": 9,
@@ -285,12 +481,37 @@
         "Tepasiga 1 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "ذَ", "kasra": "ذِ", "zamma": "ذُ" },
+    "vowels": {
+      "fatha": "ذَ",
+      "kasra": "ذِ",
+      "zamma": "ذُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "ذَهَب", "reading": "zahab", "meaningUz": "oltin" },
-      { "form": "O'rtasida", "word": "أُسْتَاذ", "reading": "ustāz", "meaningUz": "ustoz" },
-      { "form": "Oxirida", "word": "تِلْمِيذ", "reading": "tilmīz", "meaningUz": "o'quvchi" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "ذَهَب",
+        "reading": "zahab",
+        "meaningUz": "oltin"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "أُسْتَاذ",
+        "reading": "ustāz",
+        "meaningUz": "ustoz"
+      },
+      {
+        "form": "Oxirida",
+        "word": "تِلْمِيذ",
+        "reading": "tilmīz",
+        "meaningUz": "o'quvchi"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "za",
+      "kasra": "zi",
+      "zamma": "zu"
+    },
+    "specialRulesUz": "Peltek 'z' — til uchi tishlar uchida."
   },
   {
     "id": 10,
@@ -317,12 +538,37 @@
         "Satr ostida chapga qarab yarim oy shaklida sirpanib tugating."
       ]
     },
-    "vowels": { "fatha": "رَ", "kasra": "رِ", "zamma": "رُ" },
+    "vowels": {
+      "fatha": "رَ",
+      "kasra": "رِ",
+      "zamma": "رُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "رَجُل", "reading": "rajul", "meaningUz": "kishi" },
-      { "form": "O'rtasida", "word": "قَمَر", "reading": "qamar", "meaningUz": "oy" },
-      { "form": "Oxirida", "word": "نَهْر", "reading": "nahr", "meaningUz": "daryo" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "رَجُل",
+        "reading": "rajul",
+        "meaningUz": "kishi"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "قَمَر",
+        "reading": "qamar",
+        "meaningUz": "oy"
+      },
+      {
+        "form": "Oxirida",
+        "word": "نَهْر",
+        "reading": "nahr",
+        "meaningUz": "daryo"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "ro",
+      "kasra": "ri",
+      "zamma": "ru"
+    },
+    "specialRulesUz": "MUHIM QOIDA: ر ustida fatha (رَ) bo'lsa yo'g'on 'ro', zamma (رُ) bo'lsa yo'g'on 'ru', ostida kasra (رِ) bo'lsa esa ingichka 'ri' o'qiladi!"
   },
   {
     "id": 11,
@@ -349,12 +595,36 @@
         "Tepasiga 1 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "زَ", "kasra": "زِ", "zamma": "زُ" },
+    "vowels": {
+      "fatha": "زَ",
+      "kasra": "زِ",
+      "zamma": "زُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "زَهْرَة", "reading": "zahra", "meaningUz": "gul" },
-      { "form": "O'rtasida", "word": "مَوْز", "reading": "mawz", "meaningUz": "banan" },
-      { "form": "Oxirida", "word": "خُبْز", "reading": "xubz", "meaningUz": "non" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "زَهْرَة",
+        "reading": "zahra",
+        "meaningUz": "gul"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "مَوْز",
+        "reading": "mawz",
+        "meaningUz": "banan"
+      },
+      {
+        "form": "Oxirida",
+        "word": "خُبْز",
+        "reading": "xubz",
+        "meaningUz": "non"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "za",
+      "kasra": "zi",
+      "zamma": "zu"
+    }
   },
   {
     "id": 12,
@@ -382,12 +652,36 @@
         "Bosh/o'rta shaklda kosasiz chapga ulaning."
       ]
     },
-    "vowels": { "fatha": "سَ", "kasra": "سِ", "zamma": "سُ" },
+    "vowels": {
+      "fatha": "سَ",
+      "kasra": "سِ",
+      "zamma": "سُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "سَمَك", "reading": "samak", "meaningUz": "baliq" },
-      { "form": "O'rtasida", "word": "مَسْجِد", "reading": "masjid", "meaningUz": "masjid" },
-      { "form": "Oxirida", "word": "شَمْس", "reading": "shams", "meaningUz": "quyosh" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "سَمَك",
+        "reading": "samak",
+        "meaningUz": "baliq"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "مَسْجِد",
+        "reading": "masjid",
+        "meaningUz": "masjid"
+      },
+      {
+        "form": "Oxirida",
+        "word": "شَمْس",
+        "reading": "shams",
+        "meaningUz": "quyosh"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "sa",
+      "kasra": "si",
+      "zamma": "su"
+    }
   },
   {
     "id": 13,
@@ -414,12 +708,36 @@
         "Tishchalar ustiga uchburchak shaklida 3 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "شَ", "kasra": "شِ", "zamma": "شُ" },
+    "vowels": {
+      "fatha": "شَ",
+      "kasra": "شِ",
+      "zamma": "شُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "شَمْس", "reading": "shams", "meaningUz": "quyosh" },
-      { "form": "O'rtasida", "word": "مِشْمِش", "reading": "mishmish", "meaningUz": "o'rik" },
-      { "form": "Oxirida", "word": "عُشّ", "reading": "ushsh", "meaningUz": "uya" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "شَمْس",
+        "reading": "shams",
+        "meaningUz": "quyosh"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "مِشْمِش",
+        "reading": "mishmish",
+        "meaningUz": "o'rik"
+      },
+      {
+        "form": "Oxirida",
+        "word": "عُشّ",
+        "reading": "ushsh",
+        "meaningUz": "uya"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "sha",
+      "kasra": "shi",
+      "zamma": "shu"
+    }
   },
   {
     "id": 14,
@@ -446,12 +764,37 @@
         "Kichik tishcha yasab, alohida/oxirgi shaklda satr ostiga kosa tushiring."
       ]
     },
-    "vowels": { "fatha": "صَ", "kasra": "صِ", "zamma": "صُ" },
+    "vowels": {
+      "fatha": "صَ",
+      "kasra": "صِ",
+      "zamma": "صُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "صَبَاح", "reading": "sobāh", "meaningUz": "tong" },
-      { "form": "O'rtasida", "word": "بَصَل", "reading": "basol", "meaningUz": "piyoz" },
-      { "form": "Oxirida", "word": "قَمِيص", "reading": "qomīs", "meaningUz": "ko'ylak" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "صَبَاح",
+        "reading": "sobāh",
+        "meaningUz": "tong"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "بَصَل",
+        "reading": "basol",
+        "meaningUz": "piyoz"
+      },
+      {
+        "form": "Oxirida",
+        "word": "قَمِيص",
+        "reading": "qomīs",
+        "meaningUz": "ko'ylak"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "so",
+      "kasra": "si",
+      "zamma": "su"
+    },
+    "specialRulesUz": "Yo'g'on (tafxim) harf: صَ 'sa' emas, yo'g'on 'so' deb o'qiladi!"
   },
   {
     "id": 15,
@@ -478,12 +821,37 @@
         "Halqaning tepasiga 1 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "ضَ", "kasra": "ضِ", "zamma": "ضُ" },
+    "vowels": {
+      "fatha": "ضَ",
+      "kasra": "ضِ",
+      "zamma": "ضُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "ضَوْء", "reading": "dow'", "meaningUz": "yorug'lik" },
-      { "form": "O'rtasida", "word": "أَخْضَر", "reading": "axdor", "meaningUz": "yashil" },
-      { "form": "Oxirida", "word": "أَرْض", "reading": "ard", "meaningUz": "yer" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "ضَوْء",
+        "reading": "dow'",
+        "meaningUz": "yorug'lik"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "أَخْضَر",
+        "reading": "axdor",
+        "meaningUz": "yashil"
+      },
+      {
+        "form": "Oxirida",
+        "word": "أَرْض",
+        "reading": "ard",
+        "meaningUz": "yer"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "do",
+      "kasra": "di",
+      "zamma": "du"
+    },
+    "specialRulesUz": "Yo'g'on (tafxim) harf: ضَ 'da' emas, og'iz to'lib chiqadigan yo'g'on 'do' o'qiladi!"
   },
   {
     "id": 16,
@@ -510,12 +878,37 @@
         "Halqaning chaproq qismiga yuqoridan pastga tik chiziq (alifdek) tushiring."
       ]
     },
-    "vowels": { "fatha": "طَ", "kasra": "طِ", "zamma": "طُ" },
+    "vowels": {
+      "fatha": "طَ",
+      "kasra": "طِ",
+      "zamma": "طُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "طَالِب", "reading": "tōlib", "meaningUz": "talaba" },
-      { "form": "O'rtasida", "word": "مَطَر", "reading": "mator", "meaningUz": "yomg'ir" },
-      { "form": "Oxirida", "word": "خَطّ", "reading": "xott", "meaningUz": "chiziq / xat" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "طَالِب",
+        "reading": "tōlib",
+        "meaningUz": "talaba"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "مَطَر",
+        "reading": "mator",
+        "meaningUz": "yomg'ir"
+      },
+      {
+        "form": "Oxirida",
+        "word": "خَطّ",
+        "reading": "xott",
+        "meaningUz": "chiziq / xat"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "to",
+      "kasra": "ti",
+      "zamma": "tu"
+    },
+    "specialRulesUz": "Yo'g'on (tafxim) harf: طَ 'ta' emas, yo'g'on 'to' deb o'qiladi!"
   },
   {
     "id": 17,
@@ -542,12 +935,37 @@
         "Tayoqchaning o'ng tomoniga 1 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "ظَ", "kasra": "ظِ", "zamma": "ظُ" },
+    "vowels": {
+      "fatha": "ظَ",
+      "kasra": "ظِ",
+      "zamma": "ظُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "ظَهْر", "reading": "zohr", "meaningUz": "orqa / bel" },
-      { "form": "O'rtasida", "word": "نَظَر", "reading": "nazor", "meaningUz": "nazar" },
-      { "form": "Oxirida", "word": "حِفْظ", "reading": "hifz", "meaningUz": "saqlash / yodlash" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "ظَهْر",
+        "reading": "zohr",
+        "meaningUz": "orqa / bel"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "نَظَر",
+        "reading": "nazor",
+        "meaningUz": "nazar"
+      },
+      {
+        "form": "Oxirida",
+        "word": "حِفْظ",
+        "reading": "hifz",
+        "meaningUz": "saqlash / yodlash"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "zo",
+      "kasra": "zi",
+      "zamma": "zu"
+    },
+    "specialRulesUz": "Yo'g'on (tafxim) peltek harf: ظَ 'za' emas, yo'g'on 'zo' o'qiladi!"
   },
   {
     "id": 18,
@@ -575,12 +993,36 @@
         "O'rta shaklda chapga kirib yopilgan uchburchakcha yasang."
       ]
     },
-    "vowels": { "fatha": "عَ", "kasra": "عِ", "zamma": "عُ" },
+    "vowels": {
+      "fatha": "عَ",
+      "kasra": "عِ",
+      "zamma": "عُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "عَيْن", "reading": "'ayn", "meaningUz": "ko'z / buloq" },
-      { "form": "O'rtasida", "word": "مَعْلُوم", "reading": "ma'lūm", "meaningUz": "ma'lum" },
-      { "form": "Oxirida", "word": "رَبِيع", "reading": "rabī'", "meaningUz": "bahor" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "عَيْن",
+        "reading": "'ayn",
+        "meaningUz": "ko'z / buloq"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "مَعْلُوم",
+        "reading": "ma'lūm",
+        "meaningUz": "ma'lum"
+      },
+      {
+        "form": "Oxirida",
+        "word": "رَبِيع",
+        "reading": "rabī'",
+        "meaningUz": "bahor"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "'a",
+      "kasra": "'i",
+      "zamma": "'u"
+    }
   },
   {
     "id": 19,
@@ -607,12 +1049,37 @@
         "Tepasiga 1 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "غَ", "kasra": "غِ", "zamma": "غُ" },
+    "vowels": {
+      "fatha": "غَ",
+      "kasra": "غِ",
+      "zamma": "غُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "غَرْب", "reading": "g'arb", "meaningUz": "g'arb" },
-      { "form": "O'rtasida", "word": "مَغْرِب", "reading": "mag'rib", "meaningUz": "shom / g'arb" },
-      { "form": "Oxirida", "word": "فَارِغ", "reading": "fārig'", "meaningUz": "bo'sh" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "غَرْب",
+        "reading": "g'arb",
+        "meaningUz": "g'arb"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "مَغْرِب",
+        "reading": "mag'rib",
+        "meaningUz": "shom / g'arb"
+      },
+      {
+        "form": "Oxirida",
+        "word": "فَارِغ",
+        "reading": "fārig'",
+        "meaningUz": "bo'sh"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "g'o",
+      "kasra": "g'i",
+      "zamma": "g'u"
+    },
+    "specialRulesUz": "Yo'g'on (tafxim) harf: غَ 'g'a' emas, chuqur 'g'o' ga moyil o'qiladi!"
   },
   {
     "id": 20,
@@ -640,12 +1107,36 @@
         "Boshchasining tepasiga 1 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "فَ", "kasra": "فِ", "zamma": "فُ" },
+    "vowels": {
+      "fatha": "فَ",
+      "kasra": "فِ",
+      "zamma": "فُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "فَم", "reading": "fam", "meaningUz": "og'iz" },
-      { "form": "O'rtasida", "word": "مِفْتَاح", "reading": "miftāh", "meaningUz": "kalit" },
-      { "form": "Oxirida", "word": "هَاتِف", "reading": "hātif", "meaningUz": "telefon" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "فَم",
+        "reading": "fam",
+        "meaningUz": "og'iz"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "مِفْتَاح",
+        "reading": "miftāh",
+        "meaningUz": "kalit"
+      },
+      {
+        "form": "Oxirida",
+        "word": "هَاتِف",
+        "reading": "hātif",
+        "meaningUz": "telefon"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "fa",
+      "kasra": "fi",
+      "zamma": "fu"
+    }
   },
   {
     "id": 21,
@@ -673,12 +1164,37 @@
         "Tepasiga 2 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "قَ", "kasra": "قِ", "zamma": "قُ" },
+    "vowels": {
+      "fatha": "قَ",
+      "kasra": "قِ",
+      "zamma": "قُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "قَلَم", "reading": "qalam", "meaningUz": "qalam" },
-      { "form": "O'rtasida", "word": "بَقَرَة", "reading": "baqora", "meaningUz": "sigir" },
-      { "form": "Oxirida", "word": "طَرِيق", "reading": "torīq", "meaningUz": "yo'l" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "قَلَم",
+        "reading": "qalam",
+        "meaningUz": "qalam"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "بَقَرَة",
+        "reading": "baqora",
+        "meaningUz": "sigir"
+      },
+      {
+        "form": "Oxirida",
+        "word": "طَرِيق",
+        "reading": "torīq",
+        "meaningUz": "yo'l"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "qo",
+      "kasra": "qi",
+      "zamma": "qu"
+    },
+    "specialRulesUz": "Yo'g'on (tafxim) harf: قَ 'qa' emas, chuqur 'qo' deb o'qiladi!"
   },
   {
     "id": 22,
@@ -705,12 +1221,36 @@
         "Bosh/o'rta: yuqori o'ngdan chapga qiya chiziq, so'ng satrga tushib chapga davom eting."
       ]
     },
-    "vowels": { "fatha": "كَ", "kasra": "كِ", "zamma": "كُ" },
+    "vowels": {
+      "fatha": "كَ",
+      "kasra": "كِ",
+      "zamma": "كُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "كِتَاب", "reading": "kitāb", "meaningUz": "kitob" },
-      { "form": "O'rtasida", "word": "مَكْتَبَة", "reading": "maktaba", "meaningUz": "kutubxona" },
-      { "form": "Oxirida", "word": "سَمَك", "reading": "samak", "meaningUz": "baliq" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "كِتَاب",
+        "reading": "kitāb",
+        "meaningUz": "kitob"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "مَكْتَبَة",
+        "reading": "maktaba",
+        "meaningUz": "kutubxona"
+      },
+      {
+        "form": "Oxirida",
+        "word": "سَمَك",
+        "reading": "samak",
+        "meaningUz": "baliq"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "ka",
+      "kasra": "ki",
+      "zamma": "ku"
+    }
   },
   {
     "id": 23,
@@ -737,12 +1277,37 @@
         "Alohida/oxirgi shaklda satr ostidan kosa yasab chapda tugating; bosh/o'rtada satr bo'ylab chapga ulaning."
       ]
     },
-    "vowels": { "fatha": "لَ", "kasra": "لِ", "zamma": "لُ" },
+    "vowels": {
+      "fatha": "لَ",
+      "kasra": "لِ",
+      "zamma": "لُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "لَيْمُون", "reading": "laymūn", "meaningUz": "limon" },
-      { "form": "O'rtasida", "word": "قَلَم", "reading": "qalam", "meaningUz": "qalam" },
-      { "form": "Oxirida", "word": "جَمَل", "reading": "jamal", "meaningUz": "tuya" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "لَيْمُون",
+        "reading": "laymūn",
+        "meaningUz": "limon"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "قَلَم",
+        "reading": "qalam",
+        "meaningUz": "qalam"
+      },
+      {
+        "form": "Oxirida",
+        "word": "جَمَل",
+        "reading": "jamal",
+        "meaningUz": "tuya"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "la",
+      "kasra": "li",
+      "zamma": "lu"
+    },
+    "specialRulesUz": "Odatda ingichka ('la'), lekin 'Alloh' (اللّٰه) lafzida fatha/zammandan keyin yo'g'on 'llo' o'qiladi."
   },
   {
     "id": 24,
@@ -770,12 +1335,36 @@
         "Alohida/oxirgi shaklda dumini pastga — satr ostiga tushiring."
       ]
     },
-    "vowels": { "fatha": "مَ", "kasra": "مِ", "zamma": "مُ" },
+    "vowels": {
+      "fatha": "مَ",
+      "kasra": "مِ",
+      "zamma": "مُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "مَاء", "reading": "mā'", "meaningUz": "suv" },
-      { "form": "O'rtasida", "word": "قَمَر", "reading": "qamar", "meaningUz": "oy" },
-      { "form": "Oxirida", "word": "قَلَم", "reading": "qalam", "meaningUz": "qalam" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "مَاء",
+        "reading": "mā'",
+        "meaningUz": "suv"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "قَمَر",
+        "reading": "qamar",
+        "meaningUz": "oy"
+      },
+      {
+        "form": "Oxirida",
+        "word": "قَلَم",
+        "reading": "qalam",
+        "meaningUz": "qalam"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "ma",
+      "kasra": "mi",
+      "zamma": "mu"
+    }
   },
   {
     "id": 25,
@@ -802,12 +1391,36 @@
         "Bosh/o'rtada: kichik tishcha chizib, tepasiga 1 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "نَ", "kasra": "نِ", "zamma": "نُ" },
+    "vowels": {
+      "fatha": "نَ",
+      "kasra": "نِ",
+      "zamma": "نُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "نَهْر", "reading": "nahr", "meaningUz": "daryo" },
-      { "form": "O'rtasida", "word": "بِنْت", "reading": "bint", "meaningUz": "qiz" },
-      { "form": "Oxirida", "word": "عَيْن", "reading": "'ayn", "meaningUz": "ko'z" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "نَهْر",
+        "reading": "nahr",
+        "meaningUz": "daryo"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "بِنْت",
+        "reading": "bint",
+        "meaningUz": "qiz"
+      },
+      {
+        "form": "Oxirida",
+        "word": "عَيْن",
+        "reading": "'ayn",
+        "meaningUz": "ko'z"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "na",
+      "kasra": "ni",
+      "zamma": "nu"
+    }
   },
   {
     "id": 26,
@@ -836,12 +1449,36 @@
         "Oxiri: yuqoriga ko'tarilib bayroqcha shaklida yoping."
       ]
     },
-    "vowels": { "fatha": "هَ", "kasra": "هِ", "zamma": "هُ" },
+    "vowels": {
+      "fatha": "هَ",
+      "kasra": "هِ",
+      "zamma": "هُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "هَوَاء", "reading": "hawā'", "meaningUz": "havo" },
-      { "form": "O'rtasida", "word": "نَهْر", "reading": "nahr", "meaningUz": "daryo" },
-      { "form": "Oxirida", "word": "وَجْه", "reading": "wajh", "meaningUz": "yuz" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "هَوَاء",
+        "reading": "hawā'",
+        "meaningUz": "havo"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "نَهْر",
+        "reading": "nahr",
+        "meaningUz": "daryo"
+      },
+      {
+        "form": "Oxirida",
+        "word": "وَجْه",
+        "reading": "wajh",
+        "meaningUz": "yuz"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "ha",
+      "kasra": "hi",
+      "zamma": "hu"
+    }
   },
   {
     "id": 27,
@@ -868,12 +1505,37 @@
         "Pastga tushib, satr ostida chapga qarab yoy shaklida tugating."
       ]
     },
-    "vowels": { "fatha": "وَ", "kasra": "وِ", "zamma": "وُ" },
+    "vowels": {
+      "fatha": "وَ",
+      "kasra": "وِ",
+      "zamma": "وُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "وَلَد", "reading": "walad", "meaningUz": "bola" },
-      { "form": "O'rtasida", "word": "نُور", "reading": "nūr", "meaningUz": "nur / yorug'lik" },
-      { "form": "Oxirida", "word": "دَلْو", "reading": "dalw", "meaningUz": "chelak" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "وَلَد",
+        "reading": "walad",
+        "meaningUz": "bola"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "نُور",
+        "reading": "nūr",
+        "meaningUz": "nur / yorug'lik"
+      },
+      {
+        "form": "Oxirida",
+        "word": "دَلْو",
+        "reading": "dalw",
+        "meaningUz": "chelak"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "va",
+      "kasra": "vi",
+      "zamma": "vu"
+    },
+    "specialRulesUz": "Sukunli bo'lib zammadan keyin kelsa (بُو), 'u' tovushini 2 barobar cho'zadi."
   },
   {
     "id": 28,
@@ -901,11 +1563,36 @@
         "Ostiga yonma-yon 2 ta nuqta qo'ying."
       ]
     },
-    "vowels": { "fatha": "يَ", "kasra": "يِ", "zamma": "يُ" },
+    "vowels": {
+      "fatha": "يَ",
+      "kasra": "يِ",
+      "zamma": "يُ"
+    },
     "examples": [
-      { "form": "Boshida", "word": "يَد", "reading": "yad", "meaningUz": "qo'l" },
-      { "form": "O'rtasida", "word": "بَيْت", "reading": "bayt", "meaningUz": "uy" },
-      { "form": "Oxirida", "word": "كُرْسِيّ", "reading": "kursī", "meaningUz": "stul" }
-    ]
+      {
+        "form": "Boshida",
+        "word": "يَد",
+        "reading": "yad",
+        "meaningUz": "qo'l"
+      },
+      {
+        "form": "O'rtasida",
+        "word": "بَيْت",
+        "reading": "bayt",
+        "meaningUz": "uy"
+      },
+      {
+        "form": "Oxirida",
+        "word": "كُرْسِيّ",
+        "reading": "kursī",
+        "meaningUz": "stul"
+      }
+    ],
+    "vowelReadings": {
+      "fatha": "ya",
+      "kasra": "yi",
+      "zamma": "yu"
+    },
+    "specialRulesUz": "Sukunli bo'lib kasradan keyin kelsa (بِي), 'i' tovushini 2 barobar cho'zadi."
   }
 ]

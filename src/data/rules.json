@@ -1,0 +1,162 @@
+{
+  "diacritics": [
+    {
+      "id": "fatha",
+      "nameUz": "Fatha (Tepasidagi qiya tayoqcha)",
+      "symbol": "ـَ",
+      "example": "دَ / رَ",
+      "reading": "da (ingichka) / ro (yo'g'on)",
+      "audioId": "fatha-ex",
+      "ruleUz": "Harfning tepasiga qo'yiladi. Ingichka harflarda 'a' (دَ = da, بَ = ba), yo'g'on (tafxim) va Ra (رَ) harflarida esa 'o' ga moyil (رَ = ro, صَ = so, طَ = to, قَ = qo) o'qiladi."
+    },
+    {
+      "id": "kasra",
+      "nameUz": "Kasra (Ostidagi qiya tayoqcha)",
+      "symbol": "ـِ",
+      "example": "دِ / رِ",
+      "reading": "di / ri (ingichka)",
+      "audioId": "kasra-ex",
+      "ruleUz": "Harfning ostiga qo'yiladi va 'i' tovushini beradi. Muhim: Ra (رِ) harfi kasra bilan kelganda yo'g'on emas, ingichka 'ri' deb o'qiladi!"
+    },
+    {
+      "id": "zamma",
+      "nameUz": "Zamma (Tepasidagi vergulsimon belgi)",
+      "symbol": "ـُ",
+      "example": "دُ / رُ",
+      "reading": "du / ru (yo'g'on)",
+      "audioId": "zamma-ex",
+      "ruleUz": "Harfning tepasiga qo'yiladi va lablarni do'mbaytirib 'u' tovushini beradi. Ra (رُ) zamma bilan yo'g'on 'ru' o'qiladi."
+    },
+    {
+      "id": "sukun",
+      "nameUz": "Sukun (Tepasidagi kichik doira)",
+      "symbol": "ـْ",
+      "example": "أَبْ / مَرْ",
+      "reading": "ab / mar",
+      "audioId": "sukun-ex",
+      "ruleUz": "Harfda unli yo'qligini bildiradi — harf o'zidan oldingi harfga qo'shilib to'xtaydi (masalan: بْ = b, أَبْ = ab). Ra sukunli bo'lsa, oldingi harakatga qaraydi: fatha/zammandan keyin yo'g'on (مَرْ = mar), kasradan keyin ingichka (فِرْ = fir)."
+    },
+    {
+      "id": "tashdid",
+      "nameUz": "Tashdid / Shadda (W-simon belgi)",
+      "symbol": "ـّ",
+      "example": "رَبَّ / مُحَمَّد",
+      "reading": "robba / muhammad",
+      "audioId": "tashdid-ex",
+      "ruleUz": "Harfni ikkilantirib (bosib) o'qishni bildiradi: birinchisi sukunli, ikkinchisi harakatli o'qiladi (رَبَّ = rob-ba)."
+    },
+    {
+      "id": "tanvin",
+      "nameUz": "Tanvin (Qo'shaloq harakatlar)",
+      "symbol": "ـً ـٍ ـٌ",
+      "example": "كِتَابًا / كِتَابٌ",
+      "reading": "kitāban / kitābun",
+      "audioId": "tanvin-ex",
+      "ruleUz": "So'z oxirida qo'shaloq belgi kelib, oxiriga '-n' tovushini qo'shadi: Fatha tanvin (-an/-on), Kasra tanvin (-in), Zamma tanvin (-un)."
+    },
+    {
+      "id": "mad",
+      "nameUz": "Mad (Cho'zish harflari: ا و ي)",
+      "symbol": "ـَا ـِي ـُو",
+      "example": "بَا / بِي / بُو",
+      "reading": "bā / bī / bū (2 barobar)",
+      "audioId": "mad-ex",
+      "ruleUz": "Fathadan keyin sukunli Alif (بَا), kasradan keyin sukunli Ya (بِي), zammadan keyin sukunli Vov (بُو) kelsa, unli 2 barobar cho'zib o'qiladi."
+    }
+  ],
+  "pairs": [
+    {
+      "id": "da-ro",
+      "titleUz": "Ingichka 'da' vs Yo'g'on 'ro' (Ra qoidasi)",
+      "leftAr": "دَ",
+      "leftRead": "da (ingichka)",
+      "rightAr": "رَ",
+      "rightRead": "ro (yo'g'on)",
+      "noteUz": "د ustida tayoqcha (fatha) bo'lsa 'da' o'qiladi. ر ustida tayoqcha bo'lsa esa 'ra' emas, til orqasi ko'tarilib yo'g'on 'ro' deb talaffuz qilinadi! Lekin رِ (ostida kasra) bo'lsa ingichka 'ri' o'qiladi.",
+      "audioLeft": "pair-da",
+      "audioRight": "pair-ro"
+    },
+    {
+      "id": "sa-so",
+      "titleUz": "Ingichka 'sa' (سَ) vs Yo'g'on 'so' (صَ)",
+      "leftAr": "سَ",
+      "leftRead": "sa",
+      "rightAr": "صَ",
+      "rightRead": "so",
+      "noteUz": "سَ da til tekis turadi va 'sa' chiqadi. صَ esa yo'g'on harf bo'lgani uchun fatha 'o' ga moyil 'so' bo'lib eshitiladi.",
+      "audioLeft": "pair-sa",
+      "audioRight": "pair-so"
+    },
+    {
+      "id": "ta-to",
+      "titleUz": "Ingichka 'ta' (تَ) vs Yo'g'on 'to' (طَ)",
+      "leftAr": "تَ",
+      "leftRead": "ta",
+      "rightAr": "طَ",
+      "rightRead": "to",
+      "noteUz": "تَ yengil 'ta', طَ esa og'iz to'lib chiqadigan yo'g'on 'to' dir.",
+      "audioLeft": "pair-ta",
+      "audioRight": "pair-to"
+    },
+    {
+      "id": "da-do",
+      "titleUz": "Ingichka 'da' (دَ) vs Yo'g'on 'do' (ضَ)",
+      "leftAr": "دَ",
+      "leftRead": "da",
+      "rightAr": "ضَ",
+      "rightRead": "do",
+      "noteUz": "دَ ingichka 'da', ضَ esa til cheti oziq tishga bosilib chiqadigan yo'g'on 'do' dir.",
+      "audioLeft": "pair-da",
+      "audioRight": "pair-do"
+    },
+    {
+      "id": "ka-qo",
+      "titleUz": "Ingichka 'ka' (كَ) vs Yo'g'on 'qo' (قَ)",
+      "leftAr": "كَ",
+      "leftRead": "ka",
+      "rightAr": "قَ",
+      "rightRead": "qo",
+      "noteUz": "كَ og'iz o'rtasidan 'ka', قَ til ildizidan chuqur 'qo' bo'lib o'qiladi.",
+      "audioLeft": "pair-ka",
+      "audioRight": "pair-qo"
+    }
+  ],
+  "specialSigns": [
+    {
+      "id": "ta-marbuta",
+      "symbol": "ة / ـة",
+      "nameUz": "Ta marbuta (Bog'langan Ta)",
+      "example": "مَدْرَسَة",
+      "reading": "madrasa (to'xtaganda 'a/h', ulaganda 't')",
+      "audioId": "sign-marbuta",
+      "ruleUz": "Faqat so'z oxirida keladi. To'xtab o'qilganda yumshoq 'a' (yoki 'h') kabi, davom ettirib o'qilganda esa 't' (masalan: madrasatu...) deb o'qiladi."
+    },
+    {
+      "id": "alif-maqsura",
+      "symbol": "ى",
+      "nameUz": "Alif maqsura (Nuqtasiz Ya ko'rinishidagi Alif)",
+      "example": "مُوسَى",
+      "reading": "Mūsā",
+      "audioId": "sign-maqsura",
+      "ruleUz": "So'z oxirida nuqtasiz 'ي' shaklida keladi, lekin 'i' emas, cho'ziq 'ā' (Alif) kabi o'qiladi."
+    },
+    {
+      "id": "hamza",
+      "symbol": "ء / أ / إ / ؤ / ئ",
+      "nameUz": "Hamza (Keskin bo'g'iz tovushi)",
+      "example": "سَأَلَ",
+      "reading": "sa'ala",
+      "audioId": "sign-hamza",
+      "ruleUz": "Alif, Vov yoki Ya ustida/ostida yoki alohida kelishi mumkin. Tomoq tubidan qisqa uzilib chiqadigan mustaqil tovushdir."
+    },
+    {
+      "id": "al-article",
+      "symbol": "ال",
+      "nameUz": "Al- artikli (Shamsiyya va Qamariyya)",
+      "example": "الشَّمْس / الْقَمَر",
+      "reading": "ash-shams / al-qamar",
+      "audioId": "sign-al",
+      "ruleUz": "Shamsiyya harfi oldida 'L' o'qilmaydi va keyingi harf tashdid bilan ikkilanadi (ash-shams). Qamariyya harfida esa 'L' aniq o'qiladi (al-qamar)."
+    }
+  ]
+}

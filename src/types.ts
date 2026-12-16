@@ -32,6 +32,12 @@ export interface LetterData {
     kasra: string;
     zamma: string;
   };
+  vowelReadings: {
+    fatha: string;
+    kasra: string;
+    zamma: string;
+  };
+  specialRulesUz?: string;
   examples: LetterExample[];
 }
 

@@ -12,6 +12,7 @@ import {
   SlidersHorizontal,
   RotateCcw,
   Shuffle,
+  Sparkles,
 } from 'lucide-react';
 import type { CurriculumDay, LetterData, UserProgress } from './types';
 import {
@@ -30,8 +31,9 @@ import {
 import { LetterLesson } from './components/LetterLesson';
 import { TestRunner } from './components/TestRunner';
 import { AiTutorChat } from './components/AiTutorChat';
+import { HarakatlarLab } from './components/HarakatlarLab';
 
-type Tab = 'plan' | 'alphabet' | 'flashcards' | 'stats';
+type Tab = 'plan' | 'alphabet' | 'rules' | 'flashcards' | 'stats';
 
 export function App() {
   const [tab, setTab] = useState<Tab>('plan');
@@ -157,6 +159,16 @@ export function App() {
             }}
           >
             <BookOpen size={16} /> 28 Harf Bazasi
+          </button>
+          <button
+            className={`nav-btn ${tab === 'rules' && !activeLetter ? 'active' : ''}`}
+            onClick={() => {
+              setTab('rules');
+              setActiveDay(null);
+              setActiveLetter(null);
+            }}
+          >
+            <Sparkles size={16} /> Harakatlar & Qoidalar
           </button>
           <button
             className={`nav-btn ${tab === 'flashcards' && !activeLetter ? 'active' : ''}`}
@@ -548,6 +560,9 @@ export function App() {
               </div>
             </div>
           )}
+
+          {/* Tab 2.5: Harakatlar & Qoidalar */}
+          {!activeLetter && !activeDay && tab === 'rules' && <HarakatlarLab />}
 
           {/* Tab 3: Kartochkalar (Flashcards) */}
           {!activeLetter && !activeDay && tab === 'flashcards' && (

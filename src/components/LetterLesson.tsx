@@ -165,19 +165,19 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
             className="btn"
             onClick={() => playAudio(`media/audio/${letter.slug}-fatha.mp3`, audioSpeed)}
           >
-            <Volume2 size={15} /> Fatha: <span className="arabic" style={{ fontSize: 18 }}>{letter.vowels.fatha}</span>
+            <Volume2 size={15} /> Fatha: <span className="arabic" style={{ fontSize: 18 }}>{letter.vowels.fatha}</span> ({letter.vowelReadings.fatha})
           </button>
           <button
             className="btn"
             onClick={() => playAudio(`media/audio/${letter.slug}-kasra.mp3`, audioSpeed)}
           >
-            <Volume2 size={15} /> Kasra: <span className="arabic" style={{ fontSize: 18 }}>{letter.vowels.kasra}</span>
+            <Volume2 size={15} /> Kasra: <span className="arabic" style={{ fontSize: 18 }}>{letter.vowels.kasra}</span> ({letter.vowelReadings.kasra})
           </button>
           <button
             className="btn"
             onClick={() => playAudio(`media/audio/${letter.slug}-zamma.mp3`, audioSpeed)}
           >
-            <Volume2 size={15} /> Zamma: <span className="arabic" style={{ fontSize: 18 }}>{letter.vowels.zamma}</span>
+            <Volume2 size={15} /> Zamma: <span className="arabic" style={{ fontSize: 18 }}>{letter.vowels.zamma}</span> ({letter.vowelReadings.zamma})
           </button>
         </div>
 
@@ -196,6 +196,21 @@ export const LetterLesson: React.FC<LetterLessonProps> = ({
           </span>
           <span className="badge badge-muted">Maxraj: {letter.makhrajGroup}</span>
         </div>
+
+        {letter.specialRulesUz && (
+          <div
+            style={{
+              marginTop: 12,
+              background: '#fdf0e6',
+              borderLeft: '3px solid var(--text-accent)',
+              padding: '10px 14px',
+              borderRadius: 6,
+              fontSize: 13.5,
+            }}
+          >
+            <strong>Holatga qarab o‘qilish qoidasi:</strong> {letter.specialRulesUz}
+          </div>
+        )}
       </div>
 
       {/* 4 xil shakl */}
