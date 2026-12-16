@@ -1,0 +1,911 @@
+[
+  {
+    "id": 1,
+    "slug": "alif",
+    "nameUz": "Alif",
+    "nameAr": "أَلِف",
+    "soundUz": "a / o (cho'ziq)",
+    "isolated": "ا",
+    "initial": "ا",
+    "medial": "ـا",
+    "final": "ـا",
+    "joining": "right-only",
+    "thickness": "tarqiq",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "bo'shliq",
+    "makhrajUz": "Og'iz bo'shlig'idan hech qanday to'siqsiz chiqadi. Alif o'zi mustaqil tovush bermaydi — o'zidan oldingi harfning fatha (a) unlisini cho'zib o'qish uchun xizmat qiladi.",
+    "similarDiff": "Hamza (ء) bilan adashtirmang: Alif cho'zish harfi bo'lsa, Hamza tomoq tubidan uzilib chiqadigan mustaqil tovushdir.",
+    "writingGuide": {
+      "linePosition": "Satr ustida tik chiziq",
+      "direction": "Yuqoridan pastga qarab to'g'ri chiziq tortiladi. Chap tomondagi harfga ulanmaydi!",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Yuqoridan pastga tik chiziq chizing (satrga tegib to'xtang).",
+        "So'z o'rtasida/oxirida kelsa, o'ngdagi harfdan pastdan yuqoriga ko'tarilib yoziladi."
+      ]
+    },
+    "vowels": { "fatha": "أَ", "kasra": "إِ", "zamma": "أُ" },
+    "examples": [
+      { "form": "Boshida", "word": "أَسَد", "reading": "asad", "meaningUz": "sher" },
+      { "form": "O'rtasida", "word": "كِتَاب", "reading": "kitāb", "meaningUz": "kitob" },
+      { "form": "Oxirida", "word": "دَعَا", "reading": "da'ā", "meaningUz": "chaqirdi" }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "ba",
+    "nameUz": "Ba",
+    "nameAr": "بَاء",
+    "soundUz": "b",
+    "isolated": "ب",
+    "initial": "بـ",
+    "medial": "ـبـ",
+    "final": "ـب",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "lab",
+    "makhrajUz": "Ikkala labning ho'l (ichki) qismini bir-biriga yopib ochish bilan chiqadi. O'zbekcha 'b' tovushiga juda yaqin, yumshoq aytiladi.",
+    "similarDiff": "ت (Ta) va ث (Sa) bilan shakli bir xil, faqat ب harfining ostida 1 ta nuqtasi bor.",
+    "writingGuide": {
+      "linePosition": "Satr ustida qayiqcha shaklida",
+      "direction": "O'ngdan chapga: kichik tishcha pastga tushib, satr bo'ylab chapga yuradi va oxirida yuqoriga ko'tariladi.",
+      "dots": "Ostida 1 ta nuqta",
+      "steps": [
+        "O'ng tomondan kichik vertikal chiziqcha bilan boshlang.",
+        "Satr ustida chapga qarab tekis qayiqcha chizing.",
+        "Alohida va oxirgi shaklda chap uchini yuqoriga ko'taring.",
+        "Oxirida tagiga 1 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "بَ", "kasra": "بِ", "zamma": "بُ" },
+    "examples": [
+      { "form": "Boshida", "word": "بَيْت", "reading": "bayt", "meaningUz": "uy" },
+      { "form": "O'rtasida", "word": "كَتَبَ", "reading": "kataba", "meaningUz": "yozdi" },
+      { "form": "Oxirida", "word": "كِتَاب", "reading": "kitāb", "meaningUz": "kitob" }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "ta",
+    "nameUz": "Ta",
+    "nameAr": "تَاء",
+    "soundUz": "t",
+    "isolated": "ت",
+    "initial": "تـ",
+    "medial": "ـتـ",
+    "final": "ـت",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Tilning uchi yuqori oldingi tishlarning milkka tegadigan ildiz qismiga tegib, ingichka va yumshoq 't' chiqadi.",
+    "similarDiff": "ط (To) yo'g'on 't' bo'lsa, ت (Ta) ingichka va yengil 't' dir. Nuqtasi tepasida 2 ta.",
+    "writingGuide": {
+      "linePosition": "Satr ustida qayiqcha shaklida",
+      "direction": "Xuddi ب harfi kabi o'ngdan chapga chiziladi.",
+      "dots": "Ichida/tepasida 2 ta nuqta",
+      "steps": [
+        "O'ngdan pastga tushib, satr bo'ylab chapga chizing.",
+        "Chap uchini yuqoriga ko'taring (bosh va o'rta shaklda chapga ulanadi).",
+        "Tepasiga yonma-yon 2 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "تَ", "kasra": "تِ", "zamma": "تُ" },
+    "examples": [
+      { "form": "Boshida", "word": "تَمْر", "reading": "tamr", "meaningUz": "xurmo" },
+      { "form": "O'rtasida", "word": "مَكْتَب", "reading": "maktab", "meaningUz": "stol / idora" },
+      { "form": "Oxirida", "word": "بَيْت", "reading": "bayt", "meaningUz": "uy" }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "tha",
+    "nameUz": "Sa (peltek)",
+    "nameAr": "ثَاء",
+    "soundUz": "s (til uchida)",
+    "isolated": "ث",
+    "initial": "ثـ",
+    "medial": "ـثـ",
+    "final": "ـث",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Tilning uchini yuqori oldingi tishlarning uchiga yengil tegizib, havo chiqarib aytiladi (inglizcha 'think' dagi 'th' tovushi kabi).",
+    "similarDiff": "س (Sin) oddiy o'zbekcha 's' bo'lsa, ث (Sa) til uchi tishlar orasidan chiqib aytiladigan peltek 's' dir.",
+    "writingGuide": {
+      "linePosition": "Satr ustida qayiqcha shaklida",
+      "direction": "ب va ت bilan bir xil, o'ngdan chapga chiziladi.",
+      "dots": "Tepasida 3 ta nuqta (uchburchak shaklida)",
+      "steps": [
+        "Qayiqcha asosini o'ngdan chapga chizing.",
+        "Tepasiga uchburchak ko'rinishida 3 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "ثَ", "kasra": "ثِ", "zamma": "ثُ" },
+    "examples": [
+      { "form": "Boshida", "word": "ثَوْب", "reading": "sawb", "meaningUz": "kiyim" },
+      { "form": "O'rtasida", "word": "مَثَل", "reading": "masal", "meaningUz": "misol" },
+      { "form": "Oxirida", "word": "بَحْث", "reading": "bahs", "meaningUz": "tadqiqot" }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "jim",
+    "nameUz": "Jim",
+    "nameAr": "جِيم",
+    "soundUz": "j",
+    "isolated": "ج",
+    "initial": "جـ",
+    "medial": "ـجـ",
+    "final": "ـج",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Tilning o'rtasi qattiq tanglayning o'rtasiga tegib, jarangli 'j' tovushi chiqadi ('joy' so'zidagi 'j' kabi).",
+    "similarDiff": "ح (Ha) va خ (Xo) bilan shakli bir xil. ج ning qornida/ostida 1 ta nuqta bor.",
+    "writingGuide": {
+      "linePosition": "Boshi satr ustida, qorni satr ostiga tushadi",
+      "direction": "Chapdan o'ngga qosh chizib, o'ngdan pastga va chapga yarim oy qorni chiziladi.",
+      "dots": "Ichida (yoki bosh shaklda ostida) 1 ta nuqta",
+      "steps": [
+        "Satr ustida chapdan o'ngga kichik to'lqinli qosh chizing.",
+        "O'ng uchidan orqaga — chapga va pastga katta yarim doira (qorin) tushiring.",
+        "Qornining ichiga 1 ta nuqta qo'ying (bosh/o'rta shaklda qorin yozilmaydi, nuqta satr ostida qoladi)."
+      ]
+    },
+    "vowels": { "fatha": "جَ", "kasra": "جِ", "zamma": "جُ" },
+    "examples": [
+      { "form": "Boshida", "word": "جَمَل", "reading": "jamal", "meaningUz": "tuya" },
+      { "form": "O'rtasida", "word": "مَسْجِد", "reading": "masjid", "meaningUz": "masjid" },
+      { "form": "Oxirida", "word": "ثَلْج", "reading": "salj", "meaningUz": "qor" }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "ha",
+    "nameUz": "Ha (yumshoq tomoq)",
+    "nameAr": "حَاء",
+    "soundUz": "h (bo'g'iq/issiq)",
+    "isolated": "ح",
+    "initial": "حـ",
+    "medial": "ـحـ",
+    "final": "ـح",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "tomoq",
+    "makhrajUz": "Tomoqning o'rta qismidan siqilib, xuddi qishda oynaga 'h-h' deb bug' chiqargandek toza, xirillamaydigan 'h' tovushi chiqadi.",
+    "similarDiff": "ه (Ha) yengil nafas 'h' si, خ (Xo) esa tomoqdan xirillab chiqadi. ح da umuman nuqta yo'q.",
+    "writingGuide": {
+      "linePosition": "Boshi satr ustida, qorni satr ostiga tushadi",
+      "direction": "ج harfi bilan mutlaqo bir xil chiziladi.",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Satr ustida chapdan o'ngga qosh chizing.",
+        "Alohida va oxirgi shaklda satr ostiga yarim doira qorin tushiring.",
+        "Bosh va o'rta shaklda satr bo'ylab chapga davom eting."
+      ]
+    },
+    "vowels": { "fatha": "حَ", "kasra": "حِ", "zamma": "حُ" },
+    "examples": [
+      { "form": "Boshida", "word": "حَلِيب", "reading": "halīb", "meaningUz": "sut" },
+      { "form": "O'rtasida", "word": "بَحْر", "reading": "bahr", "meaningUz": "dengiz" },
+      { "form": "Oxirida", "word": "مِلْح", "reading": "milh", "meaningUz": "tuz" }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "kha",
+    "nameUz": "Xo",
+    "nameAr": "خَاء",
+    "soundUz": "x (yo'g'on)",
+    "isolated": "خ",
+    "initial": "خـ",
+    "medial": "ـخـ",
+    "final": "ـخ",
+    "joining": "both",
+    "thickness": "tafxim",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "tomoq",
+    "makhrajUz": "Tomoqning eng yuqori qismidan (til ildizi yaqinidan) biroz xirillab, yo'g'on 'x' tovushi chiqadi ('xabar' so'zidagi 'x' dan sal qattiqroq).",
+    "similarDiff": "ح da nuqta yo'q, ج da nuqta ichida, خ da esa nuqta tepasida 1 ta.",
+    "writingGuide": {
+      "linePosition": "Boshi satr ustida, qorni satr ostida",
+      "direction": "ج va ح bilan bir xil chiziladi.",
+      "dots": "Tepasida 1 ta nuqta",
+      "steps": [
+        "Qosh va qorin shaklini ج/ح kabi chizing.",
+        "Eng tepasiga 1 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "خَ", "kasra": "خِ", "zamma": "خُ" },
+    "examples": [
+      { "form": "Boshida", "word": "خُبْز", "reading": "xubz", "meaningUz": "non" },
+      { "form": "O'rtasida", "word": "نَخْلَة", "reading": "naxla", "meaningUz": "xurmo daraxti" },
+      { "form": "Oxirida", "word": "مَطْبَخ", "reading": "matbax", "meaningUz": "oshxona" }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "dal",
+    "nameUz": "Dal",
+    "nameAr": "دَال",
+    "soundUz": "d",
+    "isolated": "د",
+    "initial": "د",
+    "medial": "ـد",
+    "final": "ـد",
+    "joining": "right-only",
+    "thickness": "tarqiq",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Til uchi yuqori oldingi tishlarning milkiga tegib, ingichka va aniq 'd' tovushi chiqadi.",
+    "similarDiff": "ذ (Zal) bilan shakli bir xil, د da nuqta yo'q. ر (Ra) dan farqi — د satr ustida burchakli o'tiradi, ر esa satr ostiga sirpanadi.",
+    "writingGuide": {
+      "linePosition": "Satr ustida o'tiradi",
+      "direction": "Yuqoridan qiya pastga tushib, satr ustida chapga buriladi. Chapga ulanmaydi!",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Satr ustidan biroz yuqoridan chapga qiya tushing.",
+        "Satrga yetganda o'ngdan chapga kichik gorizontal chiziq bilan tugating."
+      ]
+    },
+    "vowels": { "fatha": "دَ", "kasra": "دِ", "zamma": "دُ" },
+    "examples": [
+      { "form": "Boshida", "word": "دَرْس", "reading": "dars", "meaningUz": "dars" },
+      { "form": "O'rtasida", "word": "مَدْرَسَة", "reading": "madrasa", "meaningUz": "maktab" },
+      { "form": "Oxirida", "word": "يَد", "reading": "yad", "meaningUz": "qo'l" }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "dhal",
+    "nameUz": "Zal (peltek)",
+    "nameAr": "ذَال",
+    "soundUz": "z (til uchida)",
+    "isolated": "ذ",
+    "initial": "ذ",
+    "medial": "ـذ",
+    "final": "ـذ",
+    "joining": "right-only",
+    "thickness": "tarqiq",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Til uchi yuqori oldingi tishlarning uchiga tegib, jarangli peltek 'z' tovushi chiqadi (inglizcha 'this' dagi 'th' kabi).",
+    "similarDiff": "ز (Zay) oddiy 'z' bo'lsa, ذ (Zal) peltek 'z'. د (Dal) dan farqi — tepasida 1 ta nuqtasi bor.",
+    "writingGuide": {
+      "linePosition": "Satr ustida",
+      "direction": "د harfi bilan bir xil, chapga ulanmaydi.",
+      "dots": "Tepasida 1 ta nuqta",
+      "steps": [
+        "د harfi kabi burchakli asosni chizing.",
+        "Tepasiga 1 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "ذَ", "kasra": "ذِ", "zamma": "ذُ" },
+    "examples": [
+      { "form": "Boshida", "word": "ذَهَب", "reading": "zahab", "meaningUz": "oltin" },
+      { "form": "O'rtasida", "word": "أُسْتَاذ", "reading": "ustāz", "meaningUz": "ustoz" },
+      { "form": "Oxirida", "word": "تِلْمِيذ", "reading": "tilmīz", "meaningUz": "o'quvchi" }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "ra",
+    "nameUz": "Ra",
+    "nameAr": "رَاء",
+    "soundUz": "r",
+    "isolated": "ر",
+    "initial": "ر",
+    "medial": "ـر",
+    "final": "ـر",
+    "joining": "right-only",
+    "thickness": "tafxim",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Til uchi yuqori tishlar milkiga yengil titrab tegadi. Fatha va zamma bilan yo'g'on, kasra bilan ingichka o'qiladi.",
+    "similarDiff": "ز (Zay) da nuqta bor, ر da yo'q. د dan farqi — ر satr ostiga yoyilib tushadi.",
+    "writingGuide": {
+      "linePosition": "Boshi satr ustida, dumi satr ostida",
+      "direction": "Satr ustidan boshlanib, satr ostiga sirpanib chapga qayriladi. Chapga ulanmaydi!",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Satr ustidan kichik boshcha bilan pastga tushing.",
+        "Satr ostida chapga qarab yarim oy shaklida sirpanib tugating."
+      ]
+    },
+    "vowels": { "fatha": "رَ", "kasra": "رِ", "zamma": "رُ" },
+    "examples": [
+      { "form": "Boshida", "word": "رَجُل", "reading": "rajul", "meaningUz": "kishi" },
+      { "form": "O'rtasida", "word": "قَمَر", "reading": "qamar", "meaningUz": "oy" },
+      { "form": "Oxirida", "word": "نَهْر", "reading": "nahr", "meaningUz": "daryo" }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "zay",
+    "nameUz": "Zay",
+    "nameAr": "زَاي",
+    "soundUz": "z",
+    "isolated": "ز",
+    "initial": "ز",
+    "medial": "ـز",
+    "final": "ـز",
+    "joining": "right-only",
+    "thickness": "tarqiq",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Til uchi pastki oldingi tishlarning ichki yuzasiga yaqinlashib, jarangli va tiniq o'zbekcha 'z' tovushi chiqadi.",
+    "similarDiff": "ذ peltek 'z', ظ esa yo'g'on peltek 'z'. ز oddiy keskin 'z' dir.",
+    "writingGuide": {
+      "linePosition": "Boshi satr ustida, dumi satr ostida",
+      "direction": "ر bilan bir xil chiziladi, chapga ulanmaydi.",
+      "dots": "Tepasida 1 ta nuqta",
+      "steps": [
+        "ر harfi kabi satr ostiga sirpanuvchi yoy chizing.",
+        "Tepasiga 1 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "زَ", "kasra": "زِ", "zamma": "زُ" },
+    "examples": [
+      { "form": "Boshida", "word": "زَهْرَة", "reading": "zahra", "meaningUz": "gul" },
+      { "form": "O'rtasida", "word": "مَوْز", "reading": "mawz", "meaningUz": "banan" },
+      { "form": "Oxirida", "word": "خُبْز", "reading": "xubz", "meaningUz": "non" }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "sin",
+    "nameUz": "Sin",
+    "nameAr": "سِين",
+    "soundUz": "s",
+    "isolated": "س",
+    "initial": "سـ",
+    "medial": "ـسـ",
+    "final": "ـس",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Til uchi pastki tishlar orqasiga yaqinlashib, hushtaksimon ingichka 's' tovushi chiqadi.",
+    "similarDiff": "ص (Sod) yo'g'on 's', ث (Sa) peltek 's', س esa oddiy o'zbekcha 's'.",
+    "writingGuide": {
+      "linePosition": "Tishchalari satr ustida, kosachasi satr ostida",
+      "direction": "O'ngdan chapga 3 ta kichik tishcha (2 ta chuqurcha), so'ng satr ostiga katta kosa.",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Satr ustida o'ngdan chapga ketma-ket 3 ta kichik tishcha chizing.",
+        "Alohida/oxirgi shaklda satr ostiga chuqur yarim doira (kosa) tushiring.",
+        "Bosh/o'rta shaklda kosasiz chapga ulaning."
+      ]
+    },
+    "vowels": { "fatha": "سَ", "kasra": "سِ", "zamma": "سُ" },
+    "examples": [
+      { "form": "Boshida", "word": "سَمَك", "reading": "samak", "meaningUz": "baliq" },
+      { "form": "O'rtasida", "word": "مَسْجِد", "reading": "masjid", "meaningUz": "masjid" },
+      { "form": "Oxirida", "word": "شَمْس", "reading": "shams", "meaningUz": "quyosh" }
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "shin",
+    "nameUz": "Shin",
+    "nameAr": "شِين",
+    "soundUz": "sh",
+    "isolated": "ش",
+    "initial": "شـ",
+    "medial": "ـشـ",
+    "final": "ـش",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Tilning o'rtasi tanglayga ko'tarilib, yumshoq o'zbekcha 'sh' tovushi chiqadi.",
+    "similarDiff": "س bilan shakli bir xil, faqat ش ning tepasida 3 ta nuqta bor.",
+    "writingGuide": {
+      "linePosition": "Tishchalari satr ustida, kosachasi satr ostida",
+      "direction": "س harfi bilan bir xil chiziladi.",
+      "dots": "Tepasida 3 ta nuqta",
+      "steps": [
+        "س kabi 3 ta tishcha va (alohida/oxirida) satr osti kosasini chizing.",
+        "Tishchalar ustiga uchburchak shaklida 3 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "شَ", "kasra": "شِ", "zamma": "شُ" },
+    "examples": [
+      { "form": "Boshida", "word": "شَمْس", "reading": "shams", "meaningUz": "quyosh" },
+      { "form": "O'rtasida", "word": "مِشْمِش", "reading": "mishmish", "meaningUz": "o'rik" },
+      { "form": "Oxirida", "word": "عُشّ", "reading": "ushsh", "meaningUz": "uya" }
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "sad",
+    "nameUz": "Sod",
+    "nameAr": "صَاد",
+    "soundUz": "s (yo'g'on)",
+    "isolated": "ص",
+    "initial": "صـ",
+    "medial": "ـصـ",
+    "final": "ـص",
+    "joining": "both",
+    "thickness": "tafxim",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Tilning orqa qismi tanglayga ko'tarilib, og'iz ichi to'lib chiqadigan yo'g'on 's' tovushi (fatha bilan 'so' ga moyil eshitiladi).",
+    "similarDiff": "س ingichka 's', ص esa yo'g'on 's'. ض (Dod) bilan shakli bir xil, faqat ص da nuqta yo'q.",
+    "writingGuide": {
+      "linePosition": "Halqasi satr ustida, kosasi satr ostida",
+      "direction": "O'ngdan yuqoriga yoy chiqarib chapga yopiladi, keyin kichik tishcha va kosa.",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Satr ustida chapdan o'ngga emas, o'ngga qarab tuxumsimon halqa chizing va satrga qaytib chapga torting.",
+        "Kichik tishcha yasab, alohida/oxirgi shaklda satr ostiga kosa tushiring."
+      ]
+    },
+    "vowels": { "fatha": "صَ", "kasra": "صِ", "zamma": "صُ" },
+    "examples": [
+      { "form": "Boshida", "word": "صَبَاح", "reading": "sobāh", "meaningUz": "tong" },
+      { "form": "O'rtasida", "word": "بَصَل", "reading": "basol", "meaningUz": "piyoz" },
+      { "form": "Oxirida", "word": "قَمِيص", "reading": "qomīs", "meaningUz": "ko'ylak" }
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "dad",
+    "nameUz": "Dod",
+    "nameAr": "ضَاد",
+    "soundUz": "d (yo'g'on)",
+    "isolated": "ض",
+    "initial": "ضـ",
+    "medial": "ـضـ",
+    "final": "ـض",
+    "joining": "both",
+    "thickness": "tafxim",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Tilning chap yoki o'ng yon qirrasi yuqori oziq tishlarning ichki yuzasiga bosilib chiqadigan yo'g'on 'd' tovushi. Arab tili 'Dod tili' deb ham ataladi.",
+    "similarDiff": "د ingichka 'd', ض esa yo'g'on va og'iz to'la 'd'. ص dan farqi tepasida 1 ta nuqtasi bor.",
+    "writingGuide": {
+      "linePosition": "Halqasi satr ustida, kosasi satr ostida",
+      "direction": "ص harfi bilan bir xil chiziladi.",
+      "dots": "Tepasida 1 ta nuqta",
+      "steps": [
+        "ص kabi halqa, tishcha va kosani chizing.",
+        "Halqaning tepasiga 1 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "ضَ", "kasra": "ضِ", "zamma": "ضُ" },
+    "examples": [
+      { "form": "Boshida", "word": "ضَوْء", "reading": "dow'", "meaningUz": "yorug'lik" },
+      { "form": "O'rtasida", "word": "أَخْضَر", "reading": "axdor", "meaningUz": "yashil" },
+      { "form": "Oxirida", "word": "أَرْض", "reading": "ard", "meaningUz": "yer" }
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "ta-emphatic",
+    "nameUz": "To",
+    "nameAr": "طَاء",
+    "soundUz": "t (yo'g'on)",
+    "isolated": "ط",
+    "initial": "طـ",
+    "medial": "ـطـ",
+    "final": "ـط",
+    "joining": "both",
+    "thickness": "tafxim",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Til uchi yuqori tishlar milkiga tegadi, tilning orqasi esa tanglayga ko'tariladi — natijada yo'g'on 't' chiqadi.",
+    "similarDiff": "ت ingichka 't', ط esa yo'g'on 't'. ظ (Zo) bilan shakli bir xil, ط da nuqta yo'q.",
+    "writingGuide": {
+      "linePosition": "To'liq satr ustida yoziladi",
+      "direction": "Avval halqa chiziladi, so'ng yuqoridan tik tayoqcha tushiriladi.",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Satr ustida ص halqasidek yopiq halqa chizib chapga davom eting.",
+        "Halqaning chaproq qismiga yuqoridan pastga tik chiziq (alifdek) tushiring."
+      ]
+    },
+    "vowels": { "fatha": "طَ", "kasra": "طِ", "zamma": "طُ" },
+    "examples": [
+      { "form": "Boshida", "word": "طَالِب", "reading": "tōlib", "meaningUz": "talaba" },
+      { "form": "O'rtasida", "word": "مَطَر", "reading": "mator", "meaningUz": "yomg'ir" },
+      { "form": "Oxirida", "word": "خَطّ", "reading": "xott", "meaningUz": "chiziq / xat" }
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "zha",
+    "nameUz": "Zo",
+    "nameAr": "ظَاء",
+    "soundUz": "z (yo'g'on peltek)",
+    "isolated": "ظ",
+    "initial": "ظـ",
+    "medial": "ـظـ",
+    "final": "ـظ",
+    "joining": "both",
+    "thickness": "tafxim",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Til uchi yuqori oldingi tishlarning uchiga tegadi, tilning orqasi esa ko'tariladi — yo'g'on peltek 'z' chiqadi.",
+    "similarDiff": "ذ ingichka peltek 'z', ظ esa yo'g'on peltek 'z'. ط dan farqi tepasida 1 ta nuqtasi bor.",
+    "writingGuide": {
+      "linePosition": "To'liq satr ustida",
+      "direction": "ط bilan bir xil chiziladi.",
+      "dots": "Tepasida 1 ta nuqta",
+      "steps": [
+        "ط shaklini (halqa + tik tayoqcha) chizing.",
+        "Tayoqchaning o'ng tomoniga 1 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "ظَ", "kasra": "ظِ", "zamma": "ظُ" },
+    "examples": [
+      { "form": "Boshida", "word": "ظَهْر", "reading": "zohr", "meaningUz": "orqa / bel" },
+      { "form": "O'rtasida", "word": "نَظَر", "reading": "nazor", "meaningUz": "nazar" },
+      { "form": "Oxirida", "word": "حِفْظ", "reading": "hifz", "meaningUz": "saqlash / yodlash" }
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "ayn",
+    "nameUz": "Ayn",
+    "nameAr": "عَيْن",
+    "soundUz": "'a (tomoq o'rtasidan)",
+    "isolated": "ع",
+    "initial": "عـ",
+    "medial": "ـعـ",
+    "final": "ـع",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "tomoq",
+    "makhrajUz": "Tomoqning o'rta qismini yengil siqib chiqariladigan chuqur tovush. O'zbek tilida muqobili yo'q, 'ilm', 'arab', 'umr' so'zlarining asl boshlanish tovushi.",
+    "similarDiff": "غ (G'ayn) bilan shakli bir xil, ع da nuqta yo'q. O'rta va oxirgi shaklda tepasi uchburchakdek yopilib qoladi (ـعـ).",
+    "writingGuide": {
+      "linePosition": "Boshi satr ustida, qorni satr ostida",
+      "direction": "Kichik 'c' harfidek boshlanib, pastga katta qorin tushiriladi.",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Satr ustida o'ngga ochilgan kichik yarim doira chizing.",
+        "Alohida/oxirgi shaklda satr ostiga katta yarim doira qorin tushiring.",
+        "O'rta shaklda chapga kirib yopilgan uchburchakcha yasang."
+      ]
+    },
+    "vowels": { "fatha": "عَ", "kasra": "عِ", "zamma": "عُ" },
+    "examples": [
+      { "form": "Boshida", "word": "عَيْن", "reading": "'ayn", "meaningUz": "ko'z / buloq" },
+      { "form": "O'rtasida", "word": "مَعْلُوم", "reading": "ma'lūm", "meaningUz": "ma'lum" },
+      { "form": "Oxirida", "word": "رَبِيع", "reading": "rabī'", "meaningUz": "bahor" }
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "ghayn",
+    "nameUz": "G'ayn",
+    "nameAr": "غَيْن",
+    "soundUz": "g'",
+    "isolated": "غ",
+    "initial": "غـ",
+    "medial": "ـغـ",
+    "final": "ـغ",
+    "joining": "both",
+    "thickness": "tafxim",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "tomoq",
+    "makhrajUz": "Tomoqning yuqori qismidan chiqadi — o'zbekcha 'g'azab', 'g'arib' so'zlaridagi 'g'' tovushi bilan bir xil.",
+    "similarDiff": "ع da nuqta yo'q, غ da tepasida 1 ta nuqta bor.",
+    "writingGuide": {
+      "linePosition": "Boshi satr ustida, qorni satr ostida",
+      "direction": "ع harfi bilan mutlaqo bir xil chiziladi.",
+      "dots": "Tepasida 1 ta nuqta",
+      "steps": [
+        "ع kabi shaklini chizing (o'rta va oxirgi shaklda bosh halqasi yopiladi).",
+        "Tepasiga 1 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "غَ", "kasra": "غِ", "zamma": "غُ" },
+    "examples": [
+      { "form": "Boshida", "word": "غَرْب", "reading": "g'arb", "meaningUz": "g'arb" },
+      { "form": "O'rtasida", "word": "مَغْرِب", "reading": "mag'rib", "meaningUz": "shom / g'arb" },
+      { "form": "Oxirida", "word": "فَارِغ", "reading": "fārig'", "meaningUz": "bo'sh" }
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "fa",
+    "nameUz": "Fa",
+    "nameAr": "فَاء",
+    "soundUz": "f",
+    "isolated": "ف",
+    "initial": "فـ",
+    "medial": "ـفـ",
+    "final": "ـف",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "lab",
+    "makhrajUz": "Yuqori oldingi tishlarning uchi pastki labning ichki qismiga tegib, yengil 'f' tovushi chiqadi.",
+    "similarDiff": "ق (Qof) bilan boshi o'xshash, lekin ف satr ustida yoziladi va 1 ta nuqtasi bor; ق satr ostiga tushadi va 2 ta nuqtasi bor.",
+    "writingGuide": {
+      "linePosition": "To'liq satr ustida",
+      "direction": "Kichik doira halqa chizilib, satr bo'ylab chapga qayiqcha tortiladi.",
+      "dots": "Tepasida 1 ta nuqta",
+      "steps": [
+        "Satr ustidan biroz yuqorida kichik dumaloq boshcha chizing.",
+        "Bo'ynidan pastga tushib, satr bo'ylab chapga qayiqcha torting.",
+        "Boshchasining tepasiga 1 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "فَ", "kasra": "فِ", "zamma": "فُ" },
+    "examples": [
+      { "form": "Boshida", "word": "فَم", "reading": "fam", "meaningUz": "og'iz" },
+      { "form": "O'rtasida", "word": "مِفْتَاح", "reading": "miftāh", "meaningUz": "kalit" },
+      { "form": "Oxirida", "word": "هَاتِف", "reading": "hātif", "meaningUz": "telefon" }
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "qaf",
+    "nameUz": "Qof",
+    "nameAr": "قَاف",
+    "soundUz": "q (chuqur)",
+    "isolated": "ق",
+    "initial": "قـ",
+    "medial": "ـقـ",
+    "final": "ـق",
+    "joining": "both",
+    "thickness": "tafxim",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Tilning eng orqa ildizi yumshoq tanglayga tegib chiqadigan chuqur, yo'g'on 'q' tovushi ('qalam' so'zidagi 'q' kabi).",
+    "similarDiff": "ك (Kaf) ingichka 'k', ق esa chuqur yo'g'on 'q'. ف dan farqi — 2 ta nuqtasi bor va alohida/oxirgi shaklda satr ostiga tushadi.",
+    "writingGuide": {
+      "linePosition": "Boshchasi satr ustida, kosasi satr ostida",
+      "direction": "ف kabi boshcha chiziladi, lekin oxirida chuqur kosa satr ostiga tushadi.",
+      "dots": "Tepasida 2 ta nuqta",
+      "steps": [
+        "Satr ustida dumaloq boshcha chizing.",
+        "Alohida/oxirida satr ostiga chuqur kosa tushiring; bosh/o'rtada satr bo'ylab chapga davom eting.",
+        "Tepasiga 2 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "قَ", "kasra": "قِ", "zamma": "قُ" },
+    "examples": [
+      { "form": "Boshida", "word": "قَلَم", "reading": "qalam", "meaningUz": "qalam" },
+      { "form": "O'rtasida", "word": "بَقَرَة", "reading": "baqora", "meaningUz": "sigir" },
+      { "form": "Oxirida", "word": "طَرِيق", "reading": "torīq", "meaningUz": "yo'l" }
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "kaf",
+    "nameUz": "Kaf",
+    "nameAr": "كَاف",
+    "soundUz": "k",
+    "isolated": "ك",
+    "initial": "كـ",
+    "medial": "ـكـ",
+    "final": "ـك",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Tilning orqasi (ق dan biroz oldinroqda) qattiq va yumshoq tanglay chegarasiga tegib, ingichka 'k' tovushi chiqadi.",
+    "similarDiff": "Alohida/oxirgi shakldagi ichidagi belgi hamza emas, kichkina ك shaklidir. Bosh va o'rta shakli (كـ / ـكـ) esa qiya chiziq bilan boshlanadi.",
+    "writingGuide": {
+      "linePosition": "Satr ustida",
+      "direction": "Alohida shakli ل ga o'xshash, lekin tekisroq va ichida kichik ك belgisi bor. Bosh shakli yuqoridan chapga qiya tushib, o'ngga va chapga Z-simon bukiladi.",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Alohida: yuqoridan tik tushib satr ustida chapga qayiqcha torting, ichiga kichik S-simon belgi qo'ying.",
+        "Bosh/o'rta: yuqori o'ngdan chapga qiya chiziq, so'ng satrga tushib chapga davom eting."
+      ]
+    },
+    "vowels": { "fatha": "كَ", "kasra": "كِ", "zamma": "كُ" },
+    "examples": [
+      { "form": "Boshida", "word": "كِتَاب", "reading": "kitāb", "meaningUz": "kitob" },
+      { "form": "O'rtasida", "word": "مَكْتَبَة", "reading": "maktaba", "meaningUz": "kutubxona" },
+      { "form": "Oxirida", "word": "سَمَك", "reading": "samak", "meaningUz": "baliq" }
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "lam",
+    "nameUz": "Lam",
+    "nameAr": "لَام",
+    "soundUz": "l",
+    "isolated": "ل",
+    "initial": "لـ",
+    "medial": "ـلـ",
+    "final": "ـل",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Tilning oldingi qirrasi yuqori tishlar milkiga tegib, yumshoq 'l' tovushi chiqadi.",
+    "similarDiff": "Alif (ا) ga juda o'xshaydi, lekin ا chapga ulanmaydi; ل esa chap tomondagi harfga albatta ulanadi va oxirida satr ostiga kosa hosil qiladi.",
+    "writingGuide": {
+      "linePosition": "Tik tayog'i satr ustida, kosasi satr ostiga tushadi",
+      "direction": "Yuqoridan pastga tik tushib, satr ostiga yoyilib ko'tariladi.",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Yuqoridan pastga to'g'ri tik chiziq chizing.",
+        "Alohida/oxirgi shaklda satr ostidan kosa yasab chapda tugating; bosh/o'rtada satr bo'ylab chapga ulaning."
+      ]
+    },
+    "vowels": { "fatha": "لَ", "kasra": "لِ", "zamma": "لُ" },
+    "examples": [
+      { "form": "Boshida", "word": "لَيْمُون", "reading": "laymūn", "meaningUz": "limon" },
+      { "form": "O'rtasida", "word": "قَلَم", "reading": "qalam", "meaningUz": "qalam" },
+      { "form": "Oxirida", "word": "جَمَل", "reading": "jamal", "meaningUz": "tuya" }
+    ]
+  },
+  {
+    "id": 24,
+    "slug": "mim",
+    "nameUz": "Mim",
+    "nameAr": "مِيم",
+    "soundUz": "m",
+    "isolated": "م",
+    "initial": "مـ",
+    "medial": "ـمـ",
+    "final": "ـم",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "lab",
+    "makhrajUz": "Ikkala labning quruq (tashqi) qismini yopib, burun ishtirokida yumshoq 'm' tovushi chiqadi.",
+    "similarDiff": "ه (Ha) ning o'rta shakli (ـهـ) bilan adashtirmang: م bitta kichik halqa (pastga yoki tepaga), ـهـ esa ikki qavatli.",
+    "writingGuide": {
+      "linePosition": "Halqasi satr ustida, dumi alohida/oxirida satr ostiga tushadi",
+      "direction": "Kichik dumaloq halqa chizilib, chapga (yoki oxirida pastga) dum tortiladi.",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Satr ustida kichik dumaloqcha chizing.",
+        "Bosh/o'rta shaklda satr bo'ylab chapga torting.",
+        "Alohida/oxirgi shaklda dumini pastga — satr ostiga tushiring."
+      ]
+    },
+    "vowels": { "fatha": "مَ", "kasra": "مِ", "zamma": "مُ" },
+    "examples": [
+      { "form": "Boshida", "word": "مَاء", "reading": "mā'", "meaningUz": "suv" },
+      { "form": "O'rtasida", "word": "قَمَر", "reading": "qamar", "meaningUz": "oy" },
+      { "form": "Oxirida", "word": "قَلَم", "reading": "qalam", "meaningUz": "qalam" }
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "nun",
+    "nameUz": "Nun",
+    "nameAr": "نُون",
+    "soundUz": "n",
+    "isolated": "ن",
+    "initial": "نـ",
+    "medial": "ـنـ",
+    "final": "ـن",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "shamsiyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Til uchi yuqori tishlar milkiga tegib, burun orqali 'n' tovushi chiqadi.",
+    "similarDiff": "Bosh va o'rta shakli ب/ت/ث ga o'xshash, lekin tepasida 1 ta nuqta bor. Alohida va oxirgi shakli esa satr ostiga chuqur kosa bo'lib tushadi.",
+    "writingGuide": {
+      "linePosition": "Alohida/oxirida satr ostiga chuqur kosa; bosh/o'rtada satr ustida",
+      "direction": "O'ngdan pastga chuqur kosa chizib chapga ko'tariladi.",
+      "dots": "Ichida/tepasida 1 ta nuqta",
+      "steps": [
+        "Alohida/oxirida: chuqur yarim doira kosa chizing va o'rtasiga 1 ta nuqta qo'ying.",
+        "Bosh/o'rtada: kichik tishcha chizib, tepasiga 1 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "نَ", "kasra": "نِ", "zamma": "نُ" },
+    "examples": [
+      { "form": "Boshida", "word": "نَهْر", "reading": "nahr", "meaningUz": "daryo" },
+      { "form": "O'rtasida", "word": "بِنْت", "reading": "bint", "meaningUz": "qiz" },
+      { "form": "Oxirida", "word": "عَيْن", "reading": "'ayn", "meaningUz": "ko'z" }
+    ]
+  },
+  {
+    "id": 26,
+    "slug": "ha-soft",
+    "nameUz": "Ha (yengil nafas)",
+    "nameAr": "هَاء",
+    "soundUz": "h (yengil)",
+    "isolated": "ه",
+    "initial": "هـ",
+    "medial": "ـهـ",
+    "final": "ـه",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "tomoq",
+    "makhrajUz": "Tomoqning eng tubidan (ko'krakka yaqin joydan) hech qanday zo'riqishsiz, yengil nafas bilan chiqadigan 'h' tovushi ('havo' so'zidagi 'h' kabi).",
+    "similarDiff": "ح tomoq o'rtasidan siqilib chiqadi, ه esa tomoq tubidan erkin chiqadi. Oxiridagi 2 nuqtali 'ة' (Ta marbuta) dan farqli o'laroq nuqtasi yo'q.",
+    "writingGuide": {
+      "linePosition": "Satr ustida (o'rta shakli satrning ikki tomonida)",
+      "direction": "4 ta shakli bir-biridan ancha farq qiladi: alohida 'ه' tomchi shaklida, bosh 'هـ' ikki ko'zli, o'rta 'ـهـ' sakkizsimon, oxiri 'ـه' bayroqchadek.",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Alohida: yumaloq tomchi chizing.",
+        "Bosh: katta yarim doira ichiga kichik halqa chizib chapga torting.",
+        "O'rta: yuqoriga va pastga sakkiz (8) shaklida halqa yasang.",
+        "Oxiri: yuqoriga ko'tarilib bayroqcha shaklida yoping."
+      ]
+    },
+    "vowels": { "fatha": "هَ", "kasra": "هِ", "zamma": "هُ" },
+    "examples": [
+      { "form": "Boshida", "word": "هَوَاء", "reading": "hawā'", "meaningUz": "havo" },
+      { "form": "O'rtasida", "word": "نَهْر", "reading": "nahr", "meaningUz": "daryo" },
+      { "form": "Oxirida", "word": "وَجْه", "reading": "wajh", "meaningUz": "yuz" }
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "waw",
+    "nameUz": "Vov",
+    "nameAr": "وَاو",
+    "soundUz": "v / u (cho'ziq)",
+    "isolated": "و",
+    "initial": "و",
+    "medial": "ـو",
+    "final": "ـو",
+    "joining": "right-only",
+    "thickness": "tarqiq",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "lab",
+    "makhrajUz": "Ikkala labni oldinga do'mbaytirib (quvurdek qilib) chiqadi. Harakatli bo'lsa 'v' (inglizcha 'w' ga yaqin), sukunli bo'lsa zammali cho'ziq 'u' bo'ladi.",
+    "similarDiff": "ف va ق dan farqi — و chapga ulanmaydi va nuqtasi yo'q.",
+    "writingGuide": {
+      "linePosition": "Boshi satr ustida, dumi satr ostida",
+      "direction": "Kichik halqa chizilib, ر kabi satr ostiga sirpanadi. Chapga ulanmaydi!",
+      "dots": "Nuqtasi yo'q",
+      "steps": [
+        "Satr ustida kichik dumaloq boshcha chizing.",
+        "Pastga tushib, satr ostida chapga qarab yoy shaklida tugating."
+      ]
+    },
+    "vowels": { "fatha": "وَ", "kasra": "وِ", "zamma": "وُ" },
+    "examples": [
+      { "form": "Boshida", "word": "وَلَد", "reading": "walad", "meaningUz": "bola" },
+      { "form": "O'rtasida", "word": "نُور", "reading": "nūr", "meaningUz": "nur / yorug'lik" },
+      { "form": "Oxirida", "word": "دَلْو", "reading": "dalw", "meaningUz": "chelak" }
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "ya",
+    "nameUz": "Ya",
+    "nameAr": "يَاء",
+    "soundUz": "y / i (cho'ziq)",
+    "isolated": "ي",
+    "initial": "يـ",
+    "medial": "ـيـ",
+    "final": "ـي",
+    "joining": "both",
+    "thickness": "tarqiq",
+    "sunMoon": "qamariyya",
+    "makhrajGroup": "til",
+    "makhrajUz": "Tilning o'rtasi tanglayga ko'tarilib chiqadi. Harakatli bo'lsa 'y', sukunli bo'lsa kasrali cho'ziq 'i' tovushini beradi.",
+    "similarDiff": "Bosh va o'rta shakli (يـ / ـيـ) ت bilan adashmasligi uchun diqqat qiling: ي ning 2 ta nuqtasi OSTIDA, ت ning 2 ta nuqtasi TEPASIDA.",
+    "writingGuide": {
+      "linePosition": "Alohida/oxirida o'rdakcha shaklida satr ostiga tushadi",
+      "direction": "Alohida: S-simon egilib satr ostiga kosa tushiriladi. Bosh/o'rta: qayiqcha asosida ostida 2 nuqta.",
+      "dots": "Ostida 2 ta nuqta",
+      "steps": [
+        "Alohida/oxirida: o'ngdan kichik bosh egib, satr ostiga chuqur kosa chizing.",
+        "Bosh/o'rtada: ب kabi tishcha va satr bo'ylab chapga chiziq.",
+        "Ostiga yonma-yon 2 ta nuqta qo'ying."
+      ]
+    },
+    "vowels": { "fatha": "يَ", "kasra": "يِ", "zamma": "يُ" },
+    "examples": [
+      { "form": "Boshida", "word": "يَد", "reading": "yad", "meaningUz": "qo'l" },
+      { "form": "O'rtasida", "word": "بَيْت", "reading": "bayt", "meaningUz": "uy" },
+      { "form": "Oxirida", "word": "كُرْسِيّ", "reading": "kursī", "meaningUz": "stul" }
+    ]
+  }
+]

@@ -1,0 +1,171 @@
+[
+  {
+    "day": 1,
+    "type": "lesson",
+    "title": "Birinchi qadam: Alif va Ba",
+    "subtitle": "Arab yozuvining o'ngdan chapga yo'nalishi va ilk harflar",
+    "letterSlugs": ["alif", "ba"],
+    "tasks": [
+      "Alif va Ba harflarining audio talaffuzini 3 martadan tinglang",
+      "Har ikkala harfning 4 xil shaklini ekrandagi animatsiyada ko'ring",
+      "Daftaringizga har bir shakldan 2 qatordan chiroyli qilib yozing",
+      "Alif chapga ulanmasligini (qaysar harf) eslab qoling"
+    ]
+  },
+  {
+    "day": 2,
+    "type": "lesson",
+    "title": "Qayiqcha harflar: Ta va Sa",
+    "subtitle": "Nuqtalar soni va peltek talaffuz farqi",
+    "letterSlugs": ["ta", "tha"],
+    "tasks": [
+      "Ta (ت) va peltek Sa (ث) tovushlari farqini eshitib takrorlang",
+      "Nuqtalarning o'rni va sonini solishtiring (ب 1 ostida, ت 2 tepada, ث 3 tepada)",
+      "Daftaringizga 4 ta shaklni o'ngdan chapga yozib mashq qiling"
+    ]
+  },
+  {
+    "day": 3,
+    "type": "test",
+    "title": "1-Nazorat Testi (1–2-kunlar)",
+    "subtitle": "Alif, Ba, Ta, Sa harflarini ovozdan, shakldan va daftardan tekshirish",
+    "letterSlugs": ["alif", "ba", "ta", "tha"],
+    "tasks": [
+      "Audio test: eshitgan harfingizni to'g'ri toping",
+      "Shakl testi: so'z boshida/o'rtasida/oxirida kelgan harfni aniqlang",
+      "Daftar nazorati: daftaringizga 4 ta harfni qaramasdan yozib tekshiring"
+    ]
+  },
+  {
+    "day": 4,
+    "type": "lesson",
+    "title": "Qorinli uchlik: Jim, Ha, Xo",
+    "subtitle": "Tomoq va til tovushlari, nuqta joylashuvi",
+    "letterSlugs": ["jim", "ha", "kha"],
+    "tasks": [
+      "ح (yumshoq tomoq) va خ (xirillovchi xo) farqini audiodan tinglang",
+      "Bosh va o'rta shaklda qorin qisqarishini animatsiyada kuzating",
+      "Daftaringizga uchala harfning 4 ta shaklini yozib chiqing"
+    ]
+  },
+  {
+    "day": 5,
+    "type": "lesson",
+    "title": "Qaysar burchaklar: Dal va Zal",
+    "subtitle": "Chapga ulanmaydigan harflar va peltek 'z'",
+    "letterSlugs": ["dal", "dhal"],
+    "tasks": [
+      "د va ذ ning satr ustida qanday o'tirishini ko'ring",
+      "Peltek 'ذ' tovushini til uchini tishga tegizib talaffuz qiling",
+      "Daftaringizga alohida va oxirgi shakllarini yozing"
+    ]
+  },
+  {
+    "day": 6,
+    "type": "lesson",
+    "title": "Sirpanuvchi qaysarlar: Ra va Zay",
+    "subtitle": "Satr ostiga tushadigan harflar va tafxim/tarqiq",
+    "letterSlugs": ["ra", "zay"],
+    "tasks": [
+      "ر va ز ning د/ذ dan yozilish farqini (satr ostiga tushishini) ko'ring",
+      "Ra harfining yo'g'on va ingichka o'qilishini tinglang",
+      "Daftaringizga har ikkala harfni mashq qilib yozing"
+    ]
+  },
+  {
+    "day": 7,
+    "type": "test",
+    "title": "2-Nazorat Testi (4–6-kunlar)",
+    "subtitle": "Jim, Ha, Xo, Dal, Zal, Ra, Zay — shakllar va turlar sinovi",
+    "letterSlugs": ["jim", "ha", "kha", "dal", "dhal", "ra", "zay"],
+    "tasks": [
+      "Qaysar harflarni (chapga ulanmaydiganlarni) ajratib bering",
+      "Tomoq harflari va nuqtali harflarni ovozdan toping",
+      "Daftaringizga qaramasdan 7 ta harfni yozib tekshiring"
+    ]
+  },
+  {
+    "day": 8,
+    "type": "lesson",
+    "title": "Tishchali juftlik: Sin va Shin",
+    "subtitle": "3 tishchali yozuv va satr osti kosasi",
+    "letterSlugs": ["sin", "shin"],
+    "tasks": [
+      "س va ش dagi 3 ta tishcha qanday silliq yozilishini animatsiyada ko'ring",
+      "Ingichka 's' va 'sh' tovushlarini audio bilan solishtiring",
+      "Daftaringizga 4 xil shaklda yozib mashq qiling"
+    ]
+  },
+  {
+    "day": 9,
+    "type": "lesson",
+    "title": "Yo'g'on halqalar: Sod va Dod",
+    "subtitle": "Tafxim (yo'g'on) harflarining talaffuzi va yozilishi",
+    "letterSlugs": ["sad", "dad"],
+    "tasks": [
+      "س va ص o'rtasidagi ingichka/yo'g'on farqni eshitib mashq qiling",
+      "Dod (ض) maxrajini — til chetini oziq tishga bosishni o'rganing",
+      "Halqa + tishcha + kosa qadamlarini daftarda yozing"
+    ]
+  },
+  {
+    "day": 10,
+    "type": "lesson",
+    "title": "Yo'g'on tayoqchalar: To va Zo",
+    "subtitle": "Satr ustida qat'iy turadigan yo'g'on harflar",
+    "letterSlugs": ["ta-emphatic", "zha"],
+    "tasks": [
+      "ت (ingichka) bilan ط (yo'g'on) farqini audiodan tinglang",
+      "Avval halqa, keyin tik tayoqcha chizish tartibini ko'ring",
+      "Daftaringizga 4 ta shakldan 2 qatordan yozing"
+    ]
+  },
+  {
+    "day": 11,
+    "type": "test",
+    "title": "3-Nazorat Testi (8–10-kunlar)",
+    "subtitle": "Yo'g'on (tafxim) va ingichka (tarqiq) harflar sinovi",
+    "letterSlugs": ["sin", "shin", "sad", "dad", "ta-emphatic", "zha"],
+    "tasks": [
+      "Audio eshitib yo'g'on va ingichka harflarni ajrating",
+      "Shamsiyya harflarini va shakllarini toping",
+      "Daftaringizga 6 ta harfni diktant tarzida yozing"
+    ]
+  },
+  {
+    "day": 12,
+    "type": "lesson",
+    "title": "Tomoq va Halqa: Ayn, G'ayn, Fa, Qof",
+    "subtitle": "O'rta shaklda yopiladigan harflar va chuqur Qof",
+    "letterSlugs": ["ayn", "ghayn", "fa", "qaf"],
+    "tasks": [
+      "ع (tomoq siqilishi) tovushini diqqat bilan tinglab takrorlang",
+      "ف (satr ustida) va ق (satr ostiga tushadigan) yozuv farqini ko'ring",
+      "O'rta shaklda ع/غ qanday yopilishini daftarda mashq qiling"
+    ]
+  },
+  {
+    "day": 13,
+    "type": "lesson",
+    "title": "Asosiy ustunlar: Kaf, Lam, Mim, Nun",
+    "subtitle": "Eng ko'p uchraydigan harflar va ularning maxsus shakllari",
+    "letterSlugs": ["kaf", "lam", "mim", "nun"],
+    "tasks": [
+      "ك ning alohida va bosh shakllari farqiga e'tibor bering",
+      "ل (chapga ulanadi) va ا (chapga ulanmaydi) farqini mustahkamlang",
+      "Daftaringizga 4 ta harfning barcha shakllarini yozing"
+    ]
+  },
+  {
+    "day": 14,
+    "type": "test",
+    "title": "Yakuniy Katta Imtihon: Ha, Vov, Ya + Barcha 28 Harf",
+    "subtitle": "So'nggi 3 harfni o'zlashtirish va to'liq alifbo imtihoni",
+    "letterSlugs": ["ha-soft", "waw", "ya"],
+    "tasks": [
+      "ه (4 xil shakli), و (qaysar) va ي (ostida 2 nuqta) ni o'rganing",
+      "Daftaringizga oxirgi 3 harfni yozib belgilang",
+      "28 ta harf bo'yicha yakuniy katta testni topshiring!"
+    ]
+  }
+]

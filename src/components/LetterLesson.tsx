@@ -1,0 +1,349 @@
+import React, { useState, useEffect } from 'react';
+import {
+  Volume2,
+  Eye,
+  EyeOff,
+  RotateCcw,
+  CheckCircle2,
+  Film,
+  Image as ImageIcon,
+  Sparkles,
+  ArrowLeft,
+} from 'lucide-react';
+import type { LetterData } from '../types';
+import { playAudio } from '../utils/ramSearch';
+
+interface LetterLessonProps {
+  letter: LetterData;
+  isMastered: boolean;
+  onToggleMastered: (slug: string) => void;
+  onBack?: () => void;
+}
+
+type VisualMode = 'animation' | 'video' | 'image';
+
+export const LetterLesson: React.FC<LetterLessonProps> = ({
+  letter,
+  isMastered,
+  onToggleMastered,
+  onBack,
+}) => {
+  const [visualMode, setVisualMode] = useState<VisualMode>('animation');
+  const [selectedFormIdx, setSelectedFormIdx] = useState<number>(0);
+  const [hideGlyph, setHideGlyph] = useState<boolean>(false);
+  const [animStep, setAnimStep] = useState<number>(0);
+  const [isSlow, setIsSlow] = useState<boolean>(true);
+
+  const forms = [
+    { key: 'isolated', label: 'Alohida', glyph: letter.isolated },
+    { key: 'initial', label: 'So‘z boshida', glyph: letter.initial },
+    { key: 'medial', label: 'So‘z o‘rtasida', glyph: letter.medial },
+    { key: 'final', label: 'So‘z oxirida', glyph: letter.final },
+  ];
+
+  useEffect(() => {
+    setAnimStep(0);
+    const interval = setInterval(
+      () => {
+        setAnimStep((prev) => (prev + 1) % 4);
+      },
+      isSlow ? 1600 : 850
+    );
+    return () => clearInterval(interval);
+  }, [letter.slug, isSlow]);
+
+  const activeForm = forms[selectedFormIdx];
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
+      {/* Header */}
+      <div className="card">
+        <div className="card-header" style={{ marginBottom: 8 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+            {onBack && (
+              <button className="btn" onClick={onBack} title="Orqaga">
+                <ArrowLeft size={16} />
+              </button>
+            )}
+            <div>
+              <h2 style={{ margin: 0, fontSize: 22 }}>
+                {letter.nameUz}{' '}
+                <span className="arabic" style={{ fontSize: 28, marginLeft: 8, color: 'var(--bg-emerald)' }}>
+                  {letter.isolated}
+                </span>
+              </h2>
+              <div style={{ fontSize: 13.5, color: 'var(--text-secondary)' }}>
+                Tovushi: <strong>{letter.soundUz}</strong> • Arabcha nomi:{' '}
+                <span className="arabic">{letter.nameAr}</span>
+              </div>
+            </div>
+          </div>
+
+          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+            <button
+              className="btn btn-primary"
+              onClick={() => playAudio(`/media/audio/${letter.slug}.mp3`)}
+            >
+              <Volume2 size={16} /> Harf nomi
+            </button>
+            <button
+              className="btn"
+              onClick={() => playAudio(`/media/audio/${letter.slug}-fatha.mp3`)}
+            >
+              <Volume2 size={16} /> Fatha ({letter.vowels.fatha})
+            </button>
+          </div>
+        </div>
+
+        {/* Harf turlari / Badges */}
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginTop: 10 }}>
+          <span className={`badge ${letter.joining === 'right-only' ? 'badge-amber' : 'badge-green'}`}>
+            {letter.joining === 'right-only'
+              ? "Qaysar harf (chapga ulanmaydi)"
+              : 'Ikki tomondan ulanadi'}
+          </span>
+          <span className={`badge ${letter.thickness === 'tafxim' ? 'badge-amber' : 'badge-muted'}`}>
+            {letter.thickness === 'tafxim' ? "Yo'g'on (Tafxim)" : 'Ingichka (Tarqiq)'}
+          </span>
+          <span className="badge badge-muted">
+            {letter.sunMoon === 'shamsiyya' ? 'Shamsiyya (Quyosh)' : 'Qamariyya (Oy)'}
+          </span>
+          <span className="badge badge-muted">Maxraj: {letter.makhrajGroup}</span>
+        </div>
+      </div>
+
+      {/* 4 xil shakl */}
+      <div className="card">
+        <div className="card-header">
+          <h3 className="card-title">1. Harfning 4 xil yozilish shakli (O‘ngdan chapga)</h3>
+          <span style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+            Daftarga ko‘chirish uchun shaklni bosing
+          </span>
+        </div>
+
+        <div className="forms-grid">
+          {forms.map((f, idx) => (
+            <button
+              key={f.key}
+              type="button"
+              className="form-box"
+              onClick={() => setSelectedFormIdx(idx)}
+              style={{
+                cursor: 'pointer',
+                borderColor: selectedFormIdx === idx ? 'var(--bg-emerald)' : undefined,
+                borderWidth: selectedFormIdx === idx ? 2 : 1,
+                background: selectedFormIdx === idx ? 'var(--bg-emerald-soft)' : undefined,
+              }}
+            >
+              <div className="form-box-glyph arabic">{f.glyph}</div>
+              <div className="form-box-label">{f.label}</div>
+            </button>
+          ))}
+        </div>
+
+        {/* Jonli Yozish Namoyishi */}
+        <div className="writing-stage">
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              gap: 10,
+              flexWrap: 'wrap',
+              marginBottom: 12,
+            }}
+          >
+            <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+              <button
+                className={`btn ${visualMode === 'animation' ? 'btn-primary' : ''}`}
+                onClick={() => setVisualMode('animation')}
+              >
+                <Sparkles size={15} /> Jonli namoyish
+              </button>
+              <button
+                className={`btn ${visualMode === 'video' ? 'btn-primary' : ''}`}
+                onClick={() => setVisualMode('video')}
+              >
+                <Film size={15} /> Video (MP4)
+              </button>
+              <button
+                className={`btn ${visualMode === 'image' ? 'btn-primary' : ''}`}
+                onClick={() => setVisualMode('image')}
+              >
+                <ImageIcon size={15} /> Chizma (WebP)
+              </button>
+            </div>
+
+            {visualMode === 'animation' && (
+              <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                <button className="btn" onClick={() => setIsSlow((s) => !s)}>
+                  Tezlik: {isSlow ? 'Sekin' : 'Tez'}
+                </button>
+                <button className="btn" onClick={() => setHideGlyph((h) => !h)}>
+                  {hideGlyph ? <Eye size={15} /> : <EyeOff size={15} />}
+                  {hideGlyph ? "Ko'rsatish" : 'Yashirish'}
+                </button>
+                <button className="btn" onClick={() => setAnimStep(0)}>
+                  <RotateCcw size={15} /> Qayta
+                </button>
+              </div>
+            )}
+          </div>
+
+          {visualMode === 'animation' && (
+            <div>
+              <div className="baseline-canvas">
+                <div className="rtl-sweep">
+                  <span>Yozish: O‘ngdan chapga ⟵</span>
+                </div>
+                <div className="baseline-guide" title="Satr chizig'i" />
+                <div
+                  className={`arabic animated-glyph ${hideGlyph ? 'hidden-glyph' : ''}`}
+                  style={{
+                    transform:
+                      animStep === 0
+                        ? 'scale(0.92) translateX(12px)'
+                        : animStep === 1
+                        ? 'scale(1.04) translateX(0px)'
+                        : 'scale(1) translateX(-8px)',
+                  }}
+                >
+                  {activeForm.glyph}
+                </div>
+              </div>
+
+              <div
+                style={{
+                  marginTop: 12,
+                  display: 'grid',
+                  gridTemplateColumns: '1fr 1fr',
+                  gap: 10,
+                  fontSize: 13.5,
+                }}
+              >
+                <div style={{ background: 'var(--bg-muted)', padding: 10, borderRadius: 8 }}>
+                  <strong>Satr holati:</strong> {letter.writingGuide.linePosition}
+                </div>
+                <div style={{ background: 'var(--bg-muted)', padding: 10, borderRadius: 8 }}>
+                  <strong>Nuqtalar:</strong> {letter.writingGuide.dots}
+                </div>
+              </div>
+
+              <ol style={{ margin: '12px 0 0', paddingLeft: 20, fontSize: 13.5, color: 'var(--text-secondary)' }}>
+                {letter.writingGuide.steps.map((step, i) => (
+                  <li
+                    key={i}
+                    style={{
+                      marginBottom: 4,
+                      fontWeight: animStep % letter.writingGuide.steps.length === i ? 700 : 400,
+                      color:
+                        animStep % letter.writingGuide.steps.length === i
+                          ? 'var(--bg-emerald)'
+                          : undefined,
+                    }}
+                  >
+                    {step}
+                  </li>
+                ))}
+              </ol>
+            </div>
+          )}
+
+          {visualMode === 'video' && (
+            <div style={{ textAlign: 'center' }}>
+              <video
+                key={letter.slug}
+                src={`/media/video/${letter.slug}.mp4`}
+                controls
+                autoPlay
+                loop
+                style={{ maxWidth: '100%', borderRadius: 10, border: '1px solid var(--border-subtle)' }}
+              />
+            </div>
+          )}
+
+          {visualMode === 'image' && (
+            <div style={{ textAlign: 'center' }}>
+              <img
+                src={`/media/writing/${letter.slug}.webp`}
+                alt={`${letter.nameUz} yozilishi`}
+                style={{ maxWidth: '100%', borderRadius: 10, border: '1px solid var(--border-subtle)' }}
+              />
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* Talaffuz, Maxraj va Misollar */}
+      <div className="card">
+        <h3 className="card-title" style={{ marginBottom: 12 }}>
+          2. Talaffuz (Maxraj) va Qo‘llanilishi
+        </h3>
+        <p style={{ margin: '0 0 10px', fontSize: 14.5 }}>{letter.makhrajUz}</p>
+        <div
+          style={{
+            background: '#fdf6ee',
+            borderLeft: '3px solid var(--text-accent)',
+            padding: '10px 14px',
+            borderRadius: 6,
+            fontSize: 13.5,
+            marginBottom: 14,
+          }}
+        >
+          <strong>Adashtirmang:</strong> {letter.similarDiff}
+        </div>
+
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 10 }}>
+          {letter.examples.map((ex, i) => (
+            <div
+              key={i}
+              style={{
+                border: '1px solid var(--border-subtle)',
+                borderRadius: 10,
+                padding: 12,
+                textAlign: 'center',
+                background: 'var(--bg-page)',
+              }}
+            >
+              <div style={{ fontSize: 11.5, color: 'var(--text-secondary)', fontWeight: 600 }}>
+                {ex.form}
+              </div>
+              <div className="arabic" style={{ fontSize: 30, margin: '4px 0', color: 'var(--bg-emerald)' }}>
+                {ex.word}
+              </div>
+              <div style={{ fontSize: 13, fontWeight: 600 }}>{ex.reading}</div>
+              <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>{ex.meaningUz}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Daftarda yozdim / Epladim tugmasi */}
+      <div
+        className="card"
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 12,
+          flexWrap: 'wrap',
+          background: isMastered ? 'var(--bg-emerald-soft)' : 'var(--bg-surface)',
+        }}
+      >
+        <div>
+          <strong style={{ fontSize: 15 }}>Daftaringizga yozib mashq qildingizmi?</strong>
+          <div style={{ fontSize: 13, color: 'var(--text-secondary)' }}>
+            Har bir shakldan 2 qatordan yozib, talaffuzini takrorlagach belgilang.
+          </div>
+        </div>
+        <button
+          className={`btn ${isMastered ? 'btn-primary' : 'btn-accent'}`}
+          onClick={() => onToggleMastered(letter.slug)}
+        >
+          <CheckCircle2 size={17} />
+          {isMastered ? 'O‘zlashtirildi ✓ (Bekor qilish)' : 'Daftarda yozdim / Epladim ✓'}
+        </button>
+      </div>
+    </div>
+  );
+};
